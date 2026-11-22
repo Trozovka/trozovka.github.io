@@ -7,7 +7,7 @@
 - [WX Lite for Seafarers](https://github.com/Trozovka/wx-lite-for-cfarers): marine weather (wind, pressure, tropical cyclones) for slow satellite internet, 1-day forecast; WX Pro has 10 days.
 - [PocketMOB Alert Lite](https://github.com/Trozovka/pocketmobalert-lite): phone-to-phone man-overboard alert over Bluetooth, no internet needed.
 - [PocketVDR Lite](https://github.com/Trozovka/pocketvdr-lite): personal voyage data recorder that works offline.
-- [OpenCPN GPS Server Free](https://github.com/Trozovka/opencpn-gps-server-free): turns a phone into a Wi-Fi NMEA 0183 GPS source for OpenCPN.
+- [GPS Server for OpenCPN (Free)](https://github.com/Trozovka/gps-server-for-opencpn-free): turns a phone into a Wi-Fi NMEA 0183 GPS source for OpenCPN.
 
 ## Windows tools
 - [Trozovka Notes](https://github.com/Trozovka/Trozovka-Notes): always-on-top desktop sticky notes.
