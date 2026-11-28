@@ -1,4 +1,4 @@
-# Trozovka (John Winsome Munar)
+# John Winsome Munar
 
 > Master Mariner from the Philippines who builds practical software for seafarers: offline-first
 > Android apps for ships with slow or no internet, small Windows tools, and plain-English write-ups.
@@ -10,7 +10,7 @@
 - [GPS Server for OpenCPN (Free)](https://github.com/Trozovka/gps-server-for-opencpn-free): turns a phone into a Wi-Fi NMEA 0183 GPS source for OpenCPN.
 
 ## Windows tools
-- [Trozovka Notes](https://github.com/Trozovka/Trozovka-Notes): always-on-top desktop sticky notes.
+- [Simple Sticky Notes](https://github.com/Trozovka/simple-sticky-notes): always-on-top desktop sticky notes.
 - Simple PDF Editor and Simple Photo & Video Resizer: https://trozovka.gumroad.com
 
 ## Books
