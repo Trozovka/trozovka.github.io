@@ -4,7 +4,7 @@
 > Android apps for ships with slow or no internet, small Windows tools, and plain-English write-ups.
 
 ## Apps for seafarers (Android)
-- [WX Lite for Seafarers](https://github.com/Trozovka/wx-lite-for-cfarers): marine weather (wind, pressure, tropical cyclones) for slow satellite internet, 1-day forecast; WX Pro has 10 days.
+- [WX Free for Seafarers](https://github.com/Trozovka/wx-lite-for-cfarers): marine weather (wind, pressure, tropical cyclones) for slow satellite internet, 1-day forecast; WX Pro has 10 days.
 - [PocketMOB Alert Lite](https://github.com/Trozovka/pocketmobalert-lite): phone-to-phone man-overboard alert over Bluetooth, no internet needed.
 - [PocketVDR Lite](https://github.com/Trozovka/pocketvdr-lite): personal voyage data recorder that works offline.
 - [GPS Server for OpenCPN (Free)](https://github.com/Trozovka/gps-server-for-opencpn-free): turns a phone into a Wi-Fi NMEA 0183 GPS source for OpenCPN.
