@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navbook Guide - Great Circle, Sight Reduction and Navigation Formulas</title>
+<meta name="description" content="How Navbook works and the methods it follows: great circle and Mercator sailing, current, radar CPA, squat, almanac, sight reduction, compass error.">
+<link rel="canonical" href="https://trozovka.github.io/navbook/guide.html">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="site.css"></head>
+<body><header class="bar"><div class="in"><a class="brand" href="./">Navbook</a></div></header>
+<main style="max-width:52rem"><h1>Navbook guide</h1><p class="lead">The same help as inside the app.</p>
+<h2>Getting started</h2>
+<div class="card" style="margin-bottom:1rem"><h3>How Navbook works</h3>
+<p style="margin:.4rem 0">Pick a tool on the Tools tab. Enter the figures; the answer appears as you type, with the working underneath.</p>
+<p style="margin:.4rem 0">Every entry is saved as you type. Positions are degrees and minutes with N/S or E/W; times are always UTC.</p>
+<p style="margin:.4rem 0">Everything works offline at sea, including the almanac: Navbook computes the Sun, planets and 57 stars itself.</p>
+</div>
+<h2>Method and formulas</h2>
+<div class="card" style="margin-bottom:1rem"><h3>Great circle (Bowditch 1208)</h3>
+<div class="formula">cos D = sin L1 sin L2 + cos L1 cos L2 cos DLo</div>
+<div class="formula">tan C = sin DLo / (cos L1 tan L2 - sin L1 cos DLo)</div>
+<p style="margin:.4rem 0">Vertex: the highest latitude of the track. Composite sailing follows great circles to and from a limiting latitude, and the parallel between.</p>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>Mercator sailing</h3>
+<div class="formula">tan C = DLo / DMP     D = DLat / cos C</div>
+<p style="margin:.4rem 0">Meridional parts on the WGS-84 spheroid. On an east-west course, parallel sailing: departure = DLo x cos L.</p>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>Current</h3>
+<p style="margin:.4rem 0">Course to steer: the current&#x27;s component across the track is cancelled by heading into it; the speed made good is the ship&#x27;s remaining speed along the track plus the current&#x27;s.</p>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>Radar CPA</h3>
+<p style="margin:.4rem 0">Relative motion from two plots; the target&#x27;s true motion is relative motion plus own ship&#x27;s. CPA is the closest distance on the relative motion line; TCPA when it is reached.</p>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>Squat and UKC (Barrass)</h3>
+<div class="formula">Squat = Cb x V² / 100 (open water)    Cb x V² / 50 (confined channel)</div>
+<div class="formula">UKC = charted depth + height of tide - draft - squat</div>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>Almanac</h3>
+<p style="margin:.4rem 0">Sun and planets from the VSOP87 planetary theory, stars from the Hipparcos catalogue with proper motion, precession, nutation and aberration (Meeus, Astronomical Algorithms). Checked against Meeus&#x27; worked examples and the Nautical Almanac to 0.1&#x27;.</p>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>Sight reduction</h3>
+<div class="formula">Ho = Hs - index error - dip - refraction ± semi-diameter + parallax</div>
+<div class="formula">dip (&#x27;) = 1.76 x √(height of eye in m)</div>
+<div class="formula">sin Hc = sin L sin d + cos L cos d cos LHA</div>
+<p style="margin:.4rem 0">Intercept = Ho - Hc, towards the body when positive. Two or more lines give the fix (least squares); with course and speed, earlier lines are run on to the time of the last sight.</p>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>Compass error</h3>
+<p style="margin:.4rem 0">By azimuth: true azimuth computed for the time and position, minus the bearing taken. By amplitude: sin A = sin dec / cos lat, with the Sun&#x27;s centre on the celestial horizon.</p>
+<div class="formula">Deviation = compass error - variation (East +, West -)</div>
+</div>
+<h2>References</h2>
+<div class="card" style="margin-bottom:1rem"><h3>Sources</h3>
+<p style="margin:.4rem 0">Bowditch, N. The American Practical Navigator (NGA Pub. 9).</p>
+<p style="margin:.4rem 0">Meeus, J. Astronomical Algorithms, 2nd ed.</p>
+<p style="margin:.4rem 0">HM Nautical Almanac Office / USNO. The Nautical Almanac.</p>
+<p style="margin:.4rem 0">Bretagnon, P. and Francou, G. VSOP87 planetary theory (IMCCE).</p>
+<p style="margin:.4rem 0">Barrass, C.B. Ship Squat and Interaction.</p>
+<p style="margin:.4rem 0">IMO. COLREGs 1972.</p>
+</div>
+<p class="note">Navbook is a cross-check. The ship's approved equipment and publications remain the official tools.</p></main>
+<footer>Navbook by <a href="../">Capt. John Winsome Munar</a>, Master Mariner · <a href="./">Navbook home</a></footer></body></html>
