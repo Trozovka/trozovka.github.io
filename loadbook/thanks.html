@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Loadbook licence key</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="bar"><div class="in"><a class="brand" href="./">Loadbook</a></div></header>
+<main style="max-width:40rem">
+  <h1>Thank you</h1>
+  <p class="lead">Your licence key appears below once the payment company confirms the payment (usually a few seconds).</p>
+  <div class="card">
+    <form id="f">
+      <label>Order or reference number<br><input type="text" id="ref" required></label><br><br>
+      <label>Email used to pay<br><input type="email" id="email" required></label><br><br>
+      <input type="hidden" id="src" value="paypal">
+      <button class="btn primary" type="submit">Show my key</button>
+    </form>
+    <p id="out" style="margin-top:1rem"></p>
+  </div>
+  <div class="card" style="margin-top:1rem">
+    <h3>Then</h3>
+    <p>Open Loadbook, Settings, Licence, Enter licence key. Keep the key safe: it is your proof of purchase, and you need it again for a new computer.</p>
+  </div>
+</main>
+<script>
+const server = 'https://loadbook-licence.vercel.app';
+const q = new URLSearchParams(location.search);
+const $ = (id) => document.getElementById(id);
+$('src').value = q.get('src') === 'paymongo' ? 'paymongo' : 'paypal';
+$('ref').value = q.get('ref') || sessionStorage.getItem('pm_ref') || '';
+$('email').value = q.get('email') || '';
+async function claim(tries) {
+  const r = await fetch(`${server}/api/claim`, { method: 'POST', headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ source: $('src').value, orderRef: $('ref').value.trim(), email: $('email').value.trim() }) });
+  const j = await r.json();
+  if (r.ok) { $('out').innerHTML = 'Your key: <strong class="mono" style="font-size:1.25rem">' + j.key.replace(/[<>&]/g, '') + '</strong>'; return; }
+  if (r.status === 404 && tries > 0) { $('out').textContent = 'Waiting for the payment confirmation...'; setTimeout(() => claim(tries - 1), 4000); return; }
+  $('out').textContent = j.message || 'Not found.';
+}
+$('f').addEventListener('submit', (e) => { e.preventDefault(); claim(5); });
+if ($('ref').value && $('email').value) claim(8);
+</script>
+</body>
+</html>

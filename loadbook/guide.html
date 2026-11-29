@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loadbook Guide - Draft Survey Method, Trimming and Stability Formulas</title>
+<meta name="description" content="How to use Loadbook, and the textbook method it follows: draft survey corrections, quarter mean, trim and density corrections, trimming with two holds, GM and rolling period.">
+<link rel="canonical" href="https://trozovka.github.io/loadbook/guide.html">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="bar"><div class="in"><a class="brand" href="./">Loadbook</a><nav><a href="#start">Start</a> &nbsp; <a href="#tools">Tools</a> &nbsp; <a href="#method">Method</a> &nbsp; <a href="#references">References</a></nav></div></header>
+<main style="max-width:52rem">
+<h1>Loadbook guide</h1>
+<p class="lead">The same help that is inside the app, with pictures. The app's Help works offline; this page is for reading ashore or sharing with a colleague.</p>
+<div class="grid c2" style="margin-bottom:1rem">
+<img class="shot" src="img/survey_entry_day_phone_keypad.png" alt="Draft entry on a phone with the big keypad" loading="lazy">
+<img class="shot" src="img/survey_entry_night_phone.png" alt="Night look for the bridge" loading="lazy">
+</div>
+<h2 id="start">Getting started</h2>
+<div class="card" style="margin-bottom:1rem"><h3>1. Add your ship</h3>
+<p style="margin:.4rem 0">Ship tab, Step 1. From the stability booklet: length between perpendiculars, lightship, lightship KG, breadth, and where the draft marks are.</p>
+<p style="margin:.4rem 0">Positions are metres from midships, plus = aft. If your booklet uses plus = forward, tick that box once in Step 1 and Loadbook converts everything you enter.</p>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>2. Hydrostatic table</h3>
+<p style="margin:.4rem 0">Step 2. In Excel or LibreOffice select the cells in this column order: draft, displacement, TPC, MCTC, LCB, LCF, KM (salt water). Copy, then press Paste from Excel.</p>
+<p style="margin:.4rem 0">On joining, 0.5 m steps are enough. Fill 0.1 m steps on the first sea passage.</p>
+<p style="margin:.4rem 0">Loadbook refuses a table with a draft entered twice or a displacement that does not rise. That catches most typing errors.</p>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>3. Holds and tanks</h3>
+<p style="margin:.4rem 0">Steps 3 and 4. Any number of holds and tanks, each with capacity, LCG and VCG. Tanks also take their largest free surface moment.</p>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>4. Open a tool</h3>
+<p style="margin:.4rem 0">If a tool needs more ship details, it tells you exactly which, with a Go to ship button.</p>
+<p style="margin:.4rem 0">Every entry is saved as you type. A crash or a phone lock loses nothing.</p>
+</div>
+<h2 id="tools">Tools</h2>
+<div class="card" style="margin-bottom:1rem"><h3>Draft survey</h3>
+<p style="margin:.4rem 0">Five steps: Drafts, Density, Deductibles, Read back, Result. Use Initial and Final; when both are filled the result is the cargo loaded or discharged.</p>
+<p style="margin:.4rem 0">Drafts are entered in your walking order (change it under the menu, top right). Each mark can be metres or feet and inches. In a swell, add several readings; the mean is used.</p>
+<p style="margin:.4rem 0">Read back shows every figure in large text to read aloud to the surveyor before you calculate.</p>
+<p style="margin:.4rem 0">Compare with surveyor: enter their figure to see the difference in mt and per cent. Within 0.5 % is the usual tolerance.</p>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>Trimming</h3>
+<p style="margin:.4rem 0">Two holds: how much to put in each of any two holds to finish at the trim you want. Pick the holds in any order.</p>
+<p style="margin:.4rem 0">Holds and tanks: final drafts after loading or discharging anywhere, including a free position by LCG.</p>
+<p style="margin:.4rem 0">Last survey fills the present drafts from your last draft survey (drafts at the perpendiculars).</p>
+<p style="margin:.4rem 0">Always check that each hold can take the weight (capacity, tank top strength) before you give the order.</p>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>Stability (GM)</h3>
+<p style="margin:.4rem 0">Enter the weight and VCG of each hold and tank. Turn on Slack for a tank that is neither full nor empty; its free surface moment is added.</p>
+<p style="margin:.4rem 0">This is a simple GM check with the rolling period, not the full intact stability criteria (GZ curve). The approved loading computer remains the official tool.</p>
+</div>
+<h2 id="method">Method and formulas</h2>
+<div class="card" style="margin-bottom:1rem"><h3>Signs used everywhere</h3>
+<p style="margin:.4rem 0">Positions: metres from midships, plus = aft. Trim: plus = by the stern. Weights: plus = loaded, minus = discharged.</p>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>Draft survey</h3>
+<p style="margin:.4rem 0">Corrections to the perpendiculars use the observed (apparent) trim over the length between the marks:</p>
+<div class="formula">LBM = LBP - forward mark distance - aft mark distance</div>
+<div class="formula">correction = mark distance x apparent trim / LBM</div>
+<p style="margin:.4rem 0">Mean of means (quarter mean), which allows for hog or sag:</p>
+<div class="formula">QM = (F + A + 6 M) / 8</div>
+<p style="margin:.4rem 0">The displacement at QM is read from the table (salt water), then corrected for trim and density:</p>
+<div class="formula">1st trim correction = true trim x LCF x TPC x 100 / LBP</div>
+<div class="formula">2nd trim correction = 50 x trim² x (MCTC at QM+0.5 - MCTC at QM-0.5) / LBP</div>
+<div class="formula">density correction = displacement x (dock density - 1.025) / 1.025</div>
+<div class="formula">net displacement = displacement - deductibles</div>
+<div class="formula">constant = net displacement (initial) - lightship</div>
+<div class="formula">cargo = final net displacement - initial net displacement</div>
+<p style="margin:.4rem 0">Calculated drafts are shown to 5 decimals; observed drafts as read.</p>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>Trimming</h3>
+<p style="margin:.4rem 0">TPC and MCTC are corrected to the water density, and taken at the mean of the present and final true mean drafts:</p>
+<div class="formula">sinkage = total weight / (TPC x 100)</div>
+<div class="formula">change of trim = sum of weight x (LCG - LCF) / (MCTC x 100)</div>
+<div class="formula">forward change = - change of trim x (LBP/2 + LCF) / LBP</div>
+<div class="formula">aft change = change of trim x (LBP/2 - LCF) / LBP</div>
+<p style="margin:.4rem 0">Two holds: the two unknown weights come from two equations:</p>
+<div class="formula">w fwd + w aft = cargo</div>
+<div class="formula">w fwd x (LCG fwd - LCF) + w aft x (LCG aft - LCF) = (target trim - present trim) x MCTC x 100</div>
+</div>
+<div class="card" style="margin-bottom:1rem"><h3>Stability</h3>
+<div class="formula">KG = sum of (weight x VCG) / displacement</div>
+<div class="formula">free surface correction = sum of free surface moments / displacement</div>
+<div class="formula">GM = KM - KG - free surface correction</div>
+<p style="margin:.4rem 0">KM is read from the table at the draft for this displacement. Minimum GM shown: 0.15 m (IMO Intact Stability Code).</p>
+<p style="margin:.4rem 0">Rolling period (IMO Intact Stability Code):</p>
+<div class="formula">T = 2 x C x B / square root of GM</div>
+<div class="formula">C = 0.373 + 0.023 x B / d - 0.043 x Lwl / 100</div>
+</div>
+<h2 id="glossary">Glossary</h2>
+<div class="card" style="margin-bottom:1rem"><h3>Terms</h3>
+<p style="margin:.4rem 0">AP / FP: aft and forward perpendiculars. LBP: length between them.</p>
+<p style="margin:.4rem 0">LBM: length between the forward and aft draft marks.</p>
+<p style="margin:.4rem 0">Apparent trim: aft mean minus forward mean draft, as read at the marks. True trim: the same at the perpendiculars.</p>
+<p style="margin:.4rem 0">QM: quarter mean (mean of means) draft.</p>
+<p style="margin:.4rem 0">Hog / sag: the middle of the ship higher / lower than the mean of the ends.</p>
+<p style="margin:.4rem 0">TPC: tonnes per centimetre immersion. MCTC: moment to change trim 1 cm.</p>
+<p style="margin:.4rem 0">LCF / LCB: longitudinal centre of flotation / buoyancy.</p>
+<p style="margin:.4rem 0">KM: height of the metacentre above the keel. KG: height of the centre of gravity. GM: metacentric height.</p>
+<p style="margin:.4rem 0">FSM: free surface moment of a slack tank. FSC: the rise of G it causes.</p>
+<p style="margin:.4rem 0">Deductibles: ballast, fresh water, bunkers and other weights that are not cargo.</p>
+<p style="margin:.4rem 0">Constant: unknown weights on board (stores, sediment, spares) found at the initial survey.</p>
+</div>
+<h2 id="references">References</h2>
+<div class="card" style="margin-bottom:1rem"><h3>Sources</h3>
+<p style="margin:.4rem 0">The ship&#x27;s approved stability booklet and hydrostatic tables come first, always.</p>
+<p style="margin:.4rem 0">Barrass, C.B. and Derrett, D.R. Ship Stability for Masters and Mates. Butterworth-Heinemann.</p>
+<p style="margin:.4rem 0">UNECE. Code of Uniform Standards and Procedures for the Performance of Draught Surveys of Coal Cargoes.</p>
+<p style="margin:.4rem 0">IMO. International Code on Intact Stability, 2008 (2008 IS Code).</p>
+<p style="margin:.4rem 0">IMO. International Code for the Safe Carriage of Grain in Bulk (International Grain Code).</p>
+</div>
+<p class="note">Loadbook is a cross-check. The class-approved loading computer and the ship's approved booklets remain the official tools.</p>
+</main>
+<footer>Loadbook by <a href="../">Capt. John Winsome Munar</a>, Master Mariner · <a href="./">Loadbook home</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></footer>
+</body></html>
