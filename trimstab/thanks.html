@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Loadbook licence key</title>
+<title>Your TrimStab licence key</title>
 <meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header class="bar"><div class="in"><a class="brand" href="./">Loadbook</a></div></header>
+<header class="bar"><div class="in"><a class="brand" href="./">TrimStab</a></div></header>
 <main style="max-width:40rem">
   <h1>Thank you</h1>
   <p class="lead">Your licence key appears below once the payment company confirms the payment (usually a few seconds).</p>
@@ -22,7 +22,7 @@
   </div>
   <div class="card" style="margin-top:1rem">
     <h3>Then</h3>
-    <p>Open the app (Loadbook or Navbook), Settings, Licence, Enter licence key. Keep the key safe: it is your proof of purchase, and you need it again for a new computer.</p>
+    <p>Open the app (TrimStab or PassPlan), Settings, Licence, Enter licence key. Keep the key safe: it is your proof of purchase, and you need it again for a new computer.</p>
   </div>
 </main>
 <script>
@@ -36,7 +36,7 @@ async function claim(tries) {
     body: JSON.stringify({ orderRef: $('ref').value.trim(), email: $('email').value.trim() }) });
   const j = await r.json();
   if (r.ok) {
-    const names = { loadbook: 'Loadbook Pro', navbook: 'Navbook Pro' };
+    const names = { loadbook: 'TrimStab Pro', navbook: 'PassPlan Pro' };
     $('out').innerHTML = Object.entries(j.keys).map(([p, k]) => (names[p] || 'Key') + ': <strong class="mono" style="font-size:1.25rem">' + String(k).replace(/[<>&]/g, '') + '</strong>').join('<br>');
     return;
   }

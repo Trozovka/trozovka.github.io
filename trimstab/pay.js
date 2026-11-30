@@ -1,4 +1,4 @@
-// Buying Pro, for Loadbook and Navbook. Payment is by PayPal: a PayPal
+// Buying Pro, for TrimStab and PassPlan. Payment is by PayPal: a PayPal
 // balance, or a debit or credit card without a PayPal account. PayPal confirms
 // the payment and the amount to our licence server before any key is made
 // (the browser is never trusted). Prices here must match the licence server.
@@ -6,9 +6,9 @@ const CFG = {
   paypalClientId: '', // set when the PayPal business account is ready
   currency: 'USD',
   items: {
-    loadbook: { value: '20.00', name: 'Loadbook Pro (one payment, free updates)' },
-    navbook: { value: '20.00', name: 'Navbook Pro (one payment, free updates)' },
-    bundle: { value: '35.00', name: 'Loadbook Pro + Navbook Pro (one payment, free updates)' },
+    loadbook: { value: '20.00', name: 'TrimStab Pro (one payment, free updates)' },
+    navbook: { value: '20.00', name: 'PassPlan Pro (one payment, free updates)' },
+    bundle: { value: '35.00', name: 'TrimStab Pro + PassPlan Pro (one payment, free updates)' },
   },
 };
 const thanks = new URL('thanks.html', document.currentScript.src).href;
