@@ -14,30 +14,32 @@
   <p class="lead">Your licence key appears below once the payment company confirms the payment (usually a few seconds).</p>
   <div class="card">
     <form id="f">
-      <label>Order or reference number<br><input type="text" id="ref" required></label><br><br>
+      <label>PayPal order number<br><input type="text" id="ref" required></label><br><br>
       <label>Email used to pay<br><input type="email" id="email" required></label><br><br>
-      <input type="hidden" id="src" value="paypal">
       <button class="btn primary" type="submit">Show my key</button>
     </form>
     <p id="out" style="margin-top:1rem"></p>
   </div>
   <div class="card" style="margin-top:1rem">
     <h3>Then</h3>
-    <p>Open Loadbook, Settings, Licence, Enter licence key. Keep the key safe: it is your proof of purchase, and you need it again for a new computer.</p>
+    <p>Open the app (Loadbook or Navbook), Settings, Licence, Enter licence key. Keep the key safe: it is your proof of purchase, and you need it again for a new computer.</p>
   </div>
 </main>
 <script>
 const server = 'https://loadbook-licence.vercel.app';
 const q = new URLSearchParams(location.search);
 const $ = (id) => document.getElementById(id);
-$('src').value = q.get('src') === 'paymongo' ? 'paymongo' : 'paypal';
-$('ref').value = q.get('ref') || sessionStorage.getItem('pm_ref') || '';
+$('ref').value = q.get('ref') || '';
 $('email').value = q.get('email') || '';
 async function claim(tries) {
   const r = await fetch(`${server}/api/claim`, { method: 'POST', headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ source: $('src').value, orderRef: $('ref').value.trim(), email: $('email').value.trim() }) });
+    body: JSON.stringify({ orderRef: $('ref').value.trim(), email: $('email').value.trim() }) });
   const j = await r.json();
-  if (r.ok) { $('out').innerHTML = 'Your key: <strong class="mono" style="font-size:1.25rem">' + j.key.replace(/[<>&]/g, '') + '</strong>'; return; }
+  if (r.ok) {
+    const names = { loadbook: 'Loadbook Pro', navbook: 'Navbook Pro' };
+    $('out').innerHTML = Object.entries(j.keys).map(([p, k]) => (names[p] || 'Key') + ': <strong class="mono" style="font-size:1.25rem">' + String(k).replace(/[<>&]/g, '') + '</strong>').join('<br>');
+    return;
+  }
   if (r.status === 404 && tries > 0) { $('out').textContent = 'Waiting for the payment confirmation...'; setTimeout(() => claim(tries - 1), 4000); return; }
   $('out').textContent = j.message || 'Not found.';
 }

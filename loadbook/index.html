@@ -18,7 +18,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Loadbook","applicationCategory":"BusinessApplication",
  "operatingSystem":"Windows 10, Windows 11, Android","description":"Draft survey, trimming, arrival drafts and GM for bulk carriers. Textbook formulas, offline.",
- "offers":{"@type":"Offer","price":"2500","priceCurrency":"PHP"},
+ "offers":{"@type":"Offer","price":"20","priceCurrency":"USD"},
  "author":{"@id":"https://trozovka.github.io/#person"}}
 </script>
 </head>
@@ -35,7 +35,7 @@
     <p class="lead">Enter your ship once from the stability booklet. Then the draft survey, trimming and arrival drafts take minutes, with every line of the working shown for the surveyor. Works offline at sea.</p>
     <div class="btns">
       <a class="btn primary" href="#download">Download free</a>
-      <a class="btn" href="#buy">Buy Premium</a>
+      <a class="btn" href="#buy">Buy Pro</a>
     </div>
     <p class="note" style="margin-top:1rem">Windows 10 and 11, Android. By Capt. John Winsome Munar, Master Mariner.</p>
   </div>
@@ -66,7 +66,7 @@
 
 <h2 id="buy">Price</h2>
 <table class="plans">
-  <tr><th></th><th>Free</th><th>Premium</th></tr>
+  <tr><th></th><th>Free</th><th>Pro</th></tr>
   <tr><td>Draft survey, initial and final, cargo figure</td><td class="c">✓</td><td class="c">✓</td></tr>
   <tr><td>Stability (GM) and rolling period</td><td class="c">✓</td><td class="c">✓</td></tr>
   <tr><td>Unit converter, help and formulas</td><td class="c">✓</td><td class="c">✓</td></tr>
@@ -76,19 +76,23 @@
 </table>
 <div class="grid c2" style="margin-top:1rem">
   <div class="card">
-    <div class="price">₱2,500</div>
-    <p>One payment. Free updates for life. Two computers.</p>
-    <div id="pay" style="margin-top:1rem">
-      <div id="paypal-buttons"></div>
-      <button class="btn" id="paymongo" type="button" style="width:100%;margin-top:.6rem">Pay with GCash, Maya, QR Ph (GoTyme, Maribank, any bank) or card</button>
-      <p class="note" id="paynote" style="margin-top:.6rem"></p>
-    </div>
+    <h3>Loadbook Pro</h3>
+    <div class="price">US$20</div>
+    <p>One payment, no subscription. Free updates for life. Two computers.</p>
+    <div class="paypal" data-item="loadbook" style="margin-top:1rem"></div>
   </div>
   <div class="card">
-    <h3>After you pay</h3>
-    <p>Your licence key shows on the next page. Open Loadbook, go to Settings, Licence, Enter licence key. It needs internet once; after that Loadbook works offline. On Android, buy Premium inside the app through Google Play.</p>
-    <p style="margin-top:.8rem"><a href="thanks.html">Already paid? Get your key again</a></p>
+    <h3>Loadbook Pro + Navbook Pro</h3>
+    <div class="price">US$35</div>
+    <p>Both apps together, one payment. <a href="../navbook/">About Navbook</a></p>
+    <div class="paypal" data-item="bundle" style="margin-top:1rem"></div>
   </div>
+</div>
+<p class="note paynote" style="margin-top:.6rem"></p>
+<div class="card" style="margin-top:1rem">
+  <h3>How to pay, and after you pay</h3>
+  <p>Pay with PayPal, or with a debit or credit card (no PayPal account needed). Your licence key shows on the next page. Open Loadbook, go to Settings, Licence, Enter licence key. It needs internet once; after that Loadbook works offline. On Android, buy Pro inside the app through Google Play.</p>
+  <p style="margin-top:.8rem"><a href="thanks.html">Already paid? Get your key again</a></p>
 </div>
 
 <h2 id="download">Download</h2>
