@@ -1,1 +1,1 @@
-{"latest":"1.2.0","notes":"Passage plan with map, UKC and Excel; Moon; celestial with its own almanac, compass error, watchkeeping, ship handling, engine.","windows":"https://github.com/Trozovka/navbook-releases/releases/latest"}
+{"latest": "1.4.0", "notes": "Tools grouped by duty; wheel-over, cross-track, tidal window for a draft, harmonic tides; passage plan to OpenCPN.", "windows": "https://github.com/Trozovka/passplan-releases/releases/latest"}
