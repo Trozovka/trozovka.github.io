@@ -161,3 +161,29 @@ details p{margin:10px 0 2px}
   .card{padding:20px}
   .out .big{font-size:32px}
 }
+
+/* ---- the route page ---- */
+.routebox{background:#16242b;color:#eceff1;border-radius:18px;padding:22px;box-shadow:var(--shadow);margin-bottom:10px}
+.rform{display:grid;grid-template-columns:1fr 1fr auto auto;gap:14px;align-items:end}
+.pick{position:relative}
+.rform label,.rout .lbl{display:block;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:#90a4ae;margin-bottom:6px}
+.rform input[type=text],.rform .pick input{width:100%;padding:11px 13px;border-radius:10px;border:1px solid #37474f;background:#1c2f38;color:#fff;font:inherit;font-size:16px}
+.rform .pick input:focus{outline:2px solid #26a69a;border-color:transparent}
+.sug{position:absolute;left:0;right:0;top:100%;z-index:5;background:#22363f;border-radius:10px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.5)}
+.sug button{display:block;width:100%;text-align:left;padding:10px 13px;border:0;background:none;color:#eceff1;font:inherit;font-size:15px;cursor:pointer}
+.sug button:hover{background:#2d4853}
+.avoid{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:14.5px;color:#cfd8dc;padding-bottom:10px}
+.avoid span{color:#90a4ae}
+.avoid label{display:inline-flex;gap:5px;align-items:center;margin:0;font-size:14.5px;letter-spacing:0;text-transform:none;color:#eceff1}
+.avoid input{accent-color:#26a69a}
+.routebox .btn.primary{background:#26a69a;color:#06231f;border:0;cursor:pointer;font:inherit;font-weight:700;padding:12px 20px}
+.routebox .btn[disabled]{opacity:.6;cursor:default}
+.rout{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:14px;margin:20px 0 6px}
+.rout .big{font-size:40px;font-weight:750;color:#69f0ae;letter-spacing:-.02em;line-height:1.1;font-variant-numeric:tabular-nums}
+.rout .mid{font-size:21px;font-weight:650;font-variant-numeric:tabular-nums}
+#map{width:100%;height:auto;display:block;margin-top:8px;background:#0f1c22;border-radius:12px}
+#land{fill:#2f4650;stroke:#3d5a66;stroke-width:.25}
+#track{stroke:#ffb74d;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
+#pa,#pb{fill:#69f0ae;stroke:#0f1c22;stroke-width:.5}
+.msg{color:#ffb74d;font-size:14.5px;min-height:1.2em;margin:8px 0 0}
+@media (max-width:860px){.rform{grid-template-columns:1fr}.rout{grid-template-columns:1fr 1fr}.rout .big{font-size:32px}.routebox{padding:16px;border-radius:14px}}
