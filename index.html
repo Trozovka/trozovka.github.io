@@ -20,24 +20,35 @@
   <nav class="nav" aria-label="Main"><a href="software/">Software</a><a href="books/">Books</a><a href="writings/">Writings</a><a href="about/">About</a><a class="cta" href="software/">Downloads</a></nav>
 </div></header>
 <main>
-<div class="hero"><div class="wrap"><div class="eyebrow">Works offline at sea</div><h1>Software I use onboard, and books for ship Masters.</h1><p class="lead">Draft survey, trim and stability. Passage planning and bridge calculations. Every line of the working shown, so you can check it before you sign.</p><div class="btns"><a class="btn primary" href="software/">Software</a><a class="btn ghost" href="books/">Books</a></div><p class="fine">No account. No advertising. Free versions of everything.</p></div></div>
+<div class="hero"><div class="wrap">
+  <div class="eyebrow">Made by a ship's Master, for seafarers</div>
+  <h1 class="own">Your own <span class="rot" id="rot" data-words="trim and stability software|passage plan and navigation calculators|VDR in your pocket|weather chart for slow internet|man-overboard alarm|and more">trim and stability software</span><span class="dot">.</span></h1>
+  <p class="lead">Apps for the ship's work, on your own laptop and phone. All of them work with no internet.</p>
+  <div class="btns"><a class="btn primary" href="software/">Software</a><a class="btn ghost" href="books/">Books</a></div>
+  <div class="facts">
+    <div><b>Pay once</b><span>No yearly fee. Nothing more to pay when you join another ship.</span></div>
+    <div><b>About the price of one dinner ashore</b><span>And it is yours to keep.</span></div>
+    <div><b>Free versions of everything</b><span>No ads. No account.</span></div>
+    <div><b>No internet needed</b><span>At sea or alongside.</span></div>
+  </div>
+</div></div>
 <section><div class="wrap">
   <h2>Two programs for the ship's office and the bridge</h2>
   <p class="sub">Windows 10 and 11. Download free; pay once only if you want Pro.</p>
   <div class="grid g2">
-    <div class="card"><span class=tag>Cargo office</span><h3>TrimStab</h3><p>Draft survey, trim and stability for bulk carriers. Enter your ship once from the stability booklet; after that the survey, the trimming and the arrival drafts take minutes.</p><p class="price">Free version. Pro USD 20, one payment. Version 1.2.1.</p><a class="more" href="trimstab/">TrimStab &rarr;</a></div>
-    <div class="card"><span class=tag>Bridge</span><h3>PassPlan</h3><p>Passage plan from your ECDIS route, UKC and squat, tides, wheel-over, radar plotting, compass error, celestial, and the distance between about 3,800 ports.</p><p class="price">Most tools free. Pro USD 20, one payment. Version 1.5.0.</p><a class="more" href="passplan/">PassPlan &rarr;</a></div>
+    <div class="card"><span class=tag>Cargo office</span><h3>TrimStab</h3><p>Trim and stability software for Masters and Chief Officers. Draft survey, trimming, arrival drafts and GM, worked from your own ship&#39;s booklet.</p><p class="price">Free version. Pro USD 20, one payment. Version 1.2.1.</p><a class="more" href="trimstab/">TrimStab &rarr;</a></div>
+    <div class="card"><span class=tag>Bridge</span><h3>PassPlan</h3><p>Navigation calculators for deck officers. Passage plan from your ECDIS route, UKC and squat, tides, wheel-over, compass error, celestial, and the distance between about 3,800 ports.</p><p class="price">Most tools free. Pro USD 20, one payment. Version 1.5.0.</p><a class="more" href="passplan/">PassPlan &rarr;</a></div>
   </div>
 </div></section>
 <section class="soft"><div class="wrap">
   <div class="try">
     <div>
       <h2>Try one now: squat</h2>
-      <p class="sub">Move the sliders. This is the same textbook formula PassPlan uses, with the working shown the way the app shows it.</p>
+      <p class="sub">Move the sliders. It is the same textbook formula PassPlan uses, and you see the steps, the way the app shows them.</p>
       <ul class="plain">
-        <li><b>Shown, not hidden.</b> Every answer comes with its working, line by line.</li>
+        <li><b>You see the steps.</b> Each answer shows how it was worked out, like a textbook example.</li>
         <li><b>Textbook formulas only.</b> Barrass and Derrett, the IMO codes, the nautical almanac method.</li>
-        <li><b>Mistakes flagged beside the figure.</b> Never in a pop-up you click away.</li>
+        <li><b>Wrong entries are marked.</b> Right beside the figure, where you will see it.</li>
       </ul>
     </div>
     <div class="panel" aria-label="Squat example">
@@ -100,6 +111,18 @@
       'V in knots, Cb the block coefficient. Barrass, simplified.';
   }
   v.addEventListener('input',f);cb.addEventListener('input',f);f();
+})();
+</script>
+<script>
+// The changing words in the headline. With "reduce motion" set, they stay still.
+(function(){
+  var el=document.getElementById('rot');if(!el)return;
+  var w=el.getAttribute('data-words').split('|'),i=0;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  setInterval(function(){
+    el.classList.add('out');
+    setTimeout(function(){i=(i+1)%w.length;el.textContent=w[i];el.classList.remove('out')},380);
+  },2600);
 })();
 </script>
 </body>
