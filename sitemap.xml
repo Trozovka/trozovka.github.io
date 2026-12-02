@@ -1,13 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://trozovka.github.io/</loc><lastmod>2026-11-22</lastmod></url>
-  <url><loc>https://trozovka.github.io/weather-by-email-at-sea.html</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://trozovka.github.io/android-from-wsl2.html</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://trozovka.github.io/masters-general-account.html</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://trozovka.github.io/command-in-narrow-waters.html</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://trozovka.github.io/squat-and-ukc.html</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://trozovka.github.io/trimstab/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://trozovka.github.io/trimstab/guide.html</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://trozovka.github.io/passplan/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://trozovka.github.io/passplan/guide.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://captainmunar.com/</loc></url>
+  <url><loc>https://captainmunar.com/software/</loc></url>
+  <url><loc>https://captainmunar.com/trimstab/</loc></url>
+  <url><loc>https://captainmunar.com/trimstab/guide.html</loc></url>
+  <url><loc>https://captainmunar.com/passplan/</loc></url>
+  <url><loc>https://captainmunar.com/passplan/guide.html</loc></url>
+  <url><loc>https://captainmunar.com/route/</loc></url>
+  <url><loc>https://captainmunar.com/android/</loc></url>
+  <url><loc>https://captainmunar.com/open-source/</loc></url>
+  <url><loc>https://captainmunar.com/books/</loc></url>
+  <url><loc>https://captainmunar.com/writings/</loc></url>
+  <url><loc>https://captainmunar.com/about/</loc></url>
+  <url><loc>https://captainmunar.com/contact/</loc></url>
+  <url><loc>https://captainmunar.com/terms/</loc></url>
+  <url><loc>https://captainmunar.com/privacy/</loc></url>
+  <url><loc>https://captainmunar.com/squat-and-ukc.html</loc></url>
+  <url><loc>https://captainmunar.com/weather-by-email-at-sea.html</loc></url>
+  <url><loc>https://captainmunar.com/masters-general-account.html</loc></url>
+  <url><loc>https://captainmunar.com/android-from-wsl2.html</loc></url>
+  <url><loc>https://captainmunar.com/command-in-narrow-waters.html</loc></url>
 </urlset>

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://trozovka.github.io/sitemap.xml
 Disallow: /social/
+Sitemap: https://captainmunar.com/sitemap.xml
