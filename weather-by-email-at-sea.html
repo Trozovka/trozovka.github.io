@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Weather by Email at Sea - 10-day ship forecast with only company email | John Winsome Munar</title>
-<meta name="description" content="How Master Mariner John Winsome Munar gets a 10-day marine weather forecast (GRIB files and weather fax style charts, GFS and ECMWF) on a tramp ship that only has company email.">
+<title>Weather by Email at Sea - 10-day ship forecast with email only | John Winsome Munar</title>
+<meta name="description" content="How Master Mariner John Winsome Munar gets a 10-day marine weather forecast (GRIB files and weather fax style charts, GFS and ECMWF) on a tramp ship with email only.">
 <meta name="author" content="John Winsome Munar">
-<link rel="canonical" href="https://trozovka.github.io/weather-by-email-at-sea.html">
+<link rel="canonical" href="https://captainmunar.com/weather-by-email-at-sea.html">
 <meta property="og:title" content="Weather by Email at Sea">
-<meta property="og:description" content="How Master Mariner John Winsome Munar gets a 10-day marine weather forecast (GRIB files and weather fax style charts, GFS and ECMWF) on a tramp ship that only has company email.">
-<meta property="og:url" content="https://trozovka.github.io/weather-by-email-at-sea.html">
+<meta property="og:description" content="How Master Mariner John Winsome Munar gets a 10-day marine weather forecast (GRIB files and weather fax style charts, GFS and ECMWF) on a tramp ship with email only.">
+<meta property="og:url" content="https://captainmunar.com/weather-by-email-at-sea.html">
 <meta property="og:type" content="article">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TechArticle","headline":"Weather by Email at Sea: how I get a 10-day forecast on a ship that only has company email",
- "description":"How Master Mariner John Winsome Munar gets a 10-day marine weather forecast (GRIB files and weather fax style charts, GFS and ECMWF) on a tramp ship that only has company email.","datePublished":"2026-11-11","inLanguage":"en",
- "author":{"@type":"Person","name":"John Winsome Munar","alternateName":"Trozovka","jobTitle":"Master Mariner","url":"https://trozovka.github.io/"},
- "url":"https://trozovka.github.io/weather-by-email-at-sea.html",
+{"@context":"https://schema.org","@type":"TechArticle","headline":"Weather by Email at Sea: how I get a 10-day forecast on a ship with email only",
+ "description":"How Master Mariner John Winsome Munar gets a 10-day marine weather forecast (GRIB files and weather fax style charts, GFS and ECMWF) on a tramp ship with email only.","datePublished":"2026-11-11","inLanguage":"en",
+ "author":{"@type":"Person","name":"John Winsome Munar","alternateName":"Trozovka","jobTitle":"Master Mariner","url":"https://captainmunar.com/"},
+ "url":"https://captainmunar.com/weather-by-email-at-sea.html",
  "license":"https://creativecommons.org/licenses/by/4.0/",
  "keywords":"marine weather, GRIB, email, ship, weather fax, ECMWF, GFS, OpenCPN, Saildocs, seafarers, tramp ship"}
 </script>
@@ -42,15 +42,13 @@
 </head>
 <body>
 <main>
-<a class="back" href="https://trozovka.github.io/">&larr; John Winsome Munar</a>
+<a class="back" href="https://captainmunar.com/">&larr; John Winsome Munar</a>
 <h1>Weather by Email at Sea</h1>
-<p class="sub"><strong>How I get a 10-day weather forecast on a ship that only has company email</strong></p>
+<p class="sub"><strong>How I get a 10-day weather forecast on a ship with email only</strong></p>
 <p class="by">By <strong>John Winsome Munar</strong>, Master Mariner · November 2026 ·
 <a href="https://github.com/Trozovka/weather-by-email-at-sea">Also on GitHub</a></p>
 <p>This is a write-up of how I solved a real problem on board: getting a useful
-10-day forecast with isobars and wind, when the weather fax is broken, the
-charterer's weather service is unreliable, and the only link to the outside
-world is the ship's company email.</p>
+10-day forecast with isobars and wind, when a fax chart is not always available and the only link to the outside world is the ship's email.</p>
 <p>I built a working system for my own use. The tool itself stays private. This
 page explains the ideas behind it, in enough detail that another seafarer (or a
 developer helping one) can understand every part and build their own.</p>
@@ -84,9 +82,9 @@ tramp than on a liner, because I often have to decide a route a week ahead, and
 change it when a low or a typhoon is coming.</p>
 <p>On board I had:</p>
 <ul>
-<li>a weather fax receiver that was not working,</li>
-<li>a weather routing service from the charterers that was late and unreliable,</li>
-<li>company email on the bridge PC, and nothing else from shore,</li>
+<li>a weather fax, though a fax chart is not always available at sea,</li>
+<li>routing advice on board, beside which I wanted my own forecast as a second opinion,</li>
+<li>email on the bridge PC, and nothing else from shore,</li>
 <li>sometimes a Starlink Wi-Fi allowance of <strong>300 MB per week</strong> for the crew,
   which is gone fast if you open a normal weather website.</li>
 </ul>
@@ -416,12 +414,10 @@ the estimated ship position, so a page is never confused with another day.</p>
 <h2 id="13-getting-it-through-the-ships-email">13. Getting it through the ship's email</h2>
 <p>Ship email systems often have size limits and filters. Some things that help:</p>
 <ul>
-<li><strong>Two separate emails:</strong> one with the GRIB files, one with the pictures. If the
-  company blocks pictures, the GRIB email still arrives.</li>
+<li><strong>Two separate emails:</strong> one with the GRIB files, one with the pictures. If the pictures do not get through, the GRIB email still arrives.</li>
 <li><strong>Splitting.</strong> If the GRIB email gets bigger than a set limit, the program
   sends each file in its own email instead of one big one.</li>
-<li><strong>Several recipients.</strong> I send to the ship's email and to my own email. If the
-  company system blocks it or is down, I can still read it on my phone when we
+<li><strong>Several recipients.</strong> I send to the ship's email and to my own email. If one route is not available, I can still read it on my phone when we
   have Starlink or a local SIM.</li>
 <li><strong>Recognisable subject lines</strong>, so the ship's IT can allow them, and so I can
   find them.</li>
@@ -525,7 +521,7 @@ GDACS (UN/EC). NHC (NOAA).</p>
 <p><strong>About the author.</strong> John Winsome Munar is a Master Mariner who
 builds practical software for seafarers, including WX weather apps for slow
 ship internet, PocketMOB Alert (man-overboard alarm), PocketVDR (voyage data
-recorder) and GPS Server for OpenCPN. More at <a href="https://trozovka.github.io">trozovka.github.io</a>.</p>
+recorder) and GPS Server for OpenCPN. More at <a href="https://captainmunar.com">captainmunar.com</a>.</p>
 <p>Text © 2026 John Winsome Munar. Shared under
 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: you may share and
 adapt it with credit.</p>
