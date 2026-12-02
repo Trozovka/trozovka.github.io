@@ -2,111 +2,68 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TrimStab - Draft Survey, Trim and Stability Software for Bulk Carriers</title>
-<meta name="description" content="TrimStab: draft survey, trimming, arrival drafts and GM for bulk carriers. Textbook formulas, full working shown line by line, works offline at sea. Windows and Android. By Capt. John Winsome Munar, Master Mariner.">
-<meta name="author" content="John Winsome Munar">
-<link rel="canonical" href="https://trozovka.github.io/trimstab/">
-<meta property="og:title" content="TrimStab - draft survey, trim and stability">
-<meta property="og:description" content="Draft survey, trimming, arrival drafts and GM for bulk carriers. Works offline at sea.">
-<meta property="og:url" content="https://trozovka.github.io/trimstab/">
-<meta property="og:image" content="https://trozovka.github.io/trimstab/img/survey_result_dusk_desktop.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TrimStab","applicationCategory":"BusinessApplication",
- "operatingSystem":"Windows 10, Windows 11, Android","description":"Draft survey, trimming, arrival drafts and GM for bulk carriers. Textbook formulas, offline.",
- "offers":{"@type":"Offer","price":"20","priceCurrency":"USD"},
- "author":{"@id":"https://trozovka.github.io/#person"}}
-</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TrimStab: draft survey, trim and stability software</title>
+<meta name="description" content="Draft survey, trimming, arrival drafts and GM for bulk carriers. Every line of the working shown. Free version, Pro USD 20 once. Works offline.">
+<link rel="canonical" href="https://captainmunar.com/trimstab/">
+<meta property="og:title" content="TrimStab: draft survey, trim and stability software">
+<meta property="og:description" content="Draft survey, trimming, arrival drafts and GM for bulk carriers. Every line of the working shown. Free version, Pro USD 20 once. Works offline.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://captainmunar.com/trimstab/">
+<meta name="theme-color" content="#004d40">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TrimStab","applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.2.1","description":"Draft survey, trimming, arrival drafts and GM for bulk carriers. Every line of the working shown. Free version, Pro USD 20 once. Works offline.","url":"https://captainmunar.com/trimstab/","author":{"@type":"Person","name":"John Winsome Munar","jobTitle":"Master Mariner","url":"https://captainmunar.com/about/"},"offers":[{"@type":"Offer","price":"0","priceCurrency":"USD","name":"Free"},{"@type":"Offer","price":"20.00","priceCurrency":"USD","name":"Pro"}]}</script>
 </head>
 <body>
-<header class="bar"><div class="in">
-  <a class="brand" href="./">TrimStab</a>
-  <nav><a href="#tools">Tools</a> &nbsp; <a href="#buy">Buy</a> &nbsp; <a href="#download">Download</a> &nbsp; <a href="guide.html">Guide</a> &nbsp; <a href="../passplan/">PassPlan</a></nav>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><b>Capt. John Winsome Munar</b><small>Master Mariner</small></a>
+  <nav class="nav" aria-label="Main"><a href="../software/" aria-current=page>Software</a><a href="../books/">Books</a><a href="../writings/">Writings</a><a href="../about/">About</a><a class="cta" href="../software/">Downloads</a></nav>
 </div></header>
-
 <main>
-<section class="hero">
-  <div>
-    <h1>Draft survey, trim and stability for bulk carriers</h1>
-    <p class="lead">Enter your ship once from the stability booklet. Then the draft survey, trimming and arrival drafts take minutes, with every line of the working shown for the surveyor. Works offline at sea.</p>
-    <div class="btns">
-      <a class="btn primary" href="#download">Download free</a>
-      <a class="btn" href="#buy">Buy Pro</a>
-    </div>
-    <p class="note" style="margin-top:1rem">Windows 10 and 11, Android. By Capt. John Winsome Munar, Master Mariner.</p>
-  </div>
-  <img class="shot" src="img/survey_result_dusk_desktop.png" alt="TrimStab draft survey result with the step-by-step working" width="1366" height="900">
-</section>
-
-<h2 id="tools">What it does</h2>
-<div class="grid c3">
-  <div class="card"><h3>Draft survey</h3><p>Initial and final, in your walking order, metres or feet and inches per mark, swell readings averaged. Read back to the surveyor, then the result with the full working and the cargo figure.</p></div>
-  <div class="card"><h3>Trimming <span class="pro">Pro</span></h3><p>How much to put in each of any two holds to finish at the trim you want. Final drafts after loading or discharging anywhere. The target draft for the draft check, with belt error.</p></div>
-  <div class="card"><h3>Arrival drafts <span class="pro">Pro</span></h3><p>Fuel, diesel and water used on passage from the tanks you choose, ballast changes, and the arrival water density, against the port's draft limit.</p></div>
-  <div class="card"><h3>Stability (GM)</h3><p>KG from your loading condition, free surface of slack tanks, GM against the IMO minimum, and the rolling period.</p></div>
-  <div class="card"><h3>Grain forms <span class="pro">Pro</span></h3><p>NCB, AMSA and other grain stability forms. Coming in a free update.</p></div>
-  <div class="card"><h3>Unit converter</h3><p>Metric and long tons, stowage factor in m³/mt and ft³/LT, barrels, density, speed, temperature.</p></div>
+<div class="hero small"><div class="wrap"><h1>TrimStab</h1><p class="h1sub">Draft survey, trim and stability for bulk carriers</p><p class="lead">
+TrimStab works out the draft survey, the trimming and the arrival drafts from your own ship's booklet, and shows every line of the working, so you have a second set of figures you can check before you sign. Works offline at sea.</p><p class="fine" style="margin-top:0">Version 1.2.1, released 2 December 2026. Windows 10 and 11. Android coming to Google Play.<br>Pro USD 20, one payment. TrimStab and PassPlan Pro together USD 35.</p><div class="btns" style="margin:18px 0 8px"><a class="btn primary" href="#download">Download free</a><a class="btn ghost" href="#price">Buy Pro</a></div></div></div>
+<section style="padding-top:8px"><div class="wrap"><div class="shots"><img loading="lazy" width="1280" height="800" src="img/home_ship_dusk_desktop.png" alt="TrimStab: the ship page with the saved ships list"><img loading="lazy" width="1280" height="800" src="img/survey_result_dusk_desktop.png" alt="TrimStab: draft survey result with the working shown line by line"><img loading="lazy" width="1280" height="800" src="img/trim_two_dusk_desktop.png" alt="TrimStab: how much to load in each of two holds to finish at the wanted trim"></div><div class="prose"><h3 id="how-to-start">How to start</h3>
+<ol><li>Install TrimStab and press "Open the sample ship" to try every tool with a filled example.</li><li>Add your own ship once from the stability booklet: main details, hydrostatic table, holds and tanks. It is saved.</li><li>Open a tool and type the figures. The answer appears as you type, with the working underneath. Each page has "How this page works" if you need it.</li><li>Read the working back to the surveyor, or make the PDF survey report (Pro).</li></ol>
+<h3 id="what-it-does">What it does</h3>
+<p><strong>Draft survey.</strong> Initial and final. Read the marks in your own walking order, in metres or in feet and inches. Swell readings are averaged. Corrections to the perpendiculars, quarter mean, first and second trim corrections, density correction, deductibles, constant and cargo figure, each shown line by line.</p>
+<p><strong>PDF survey report (Pro).</strong> The whole survey, with the working, in one PDF to print or attach.</p>
+<p><strong>Trimming (Pro).</strong> How much to put in each of any two holds to finish at the trim you want. Final drafts after loading or discharging anywhere. The target draft for the draft check, with belt error.</p>
+<p><strong>Arrival drafts (Pro).</strong> Fuel, diesel and water used on passage from the tanks you choose, ballast changes and the arrival water density, against the port's draft limit.</p>
+<p><strong>Stability (GM).</strong> KG from your loading condition, free surface of slack tanks, GM against the IMO minimum, and the rolling period.</p>
+<p><strong>Unit converter.</strong> Metric and long tons, stowage factor in m³/mt and ft³/LT, barrels, density, speed, temperature.</p>
+<h3 id="built-to-stop-input-mistakes">Built to stop input mistakes</h3>
+<ul><li>Port and starboard drafts that differ too much, an unusual hog or sag, a density that cannot be dock water, a negative constant: each is flagged beside the figure, never in a pop-up.</li><li>Paste the hydrostatic table straight from Excel. TrimStab refuses a draft entered twice or a displacement that does not rise, and checks that LCB and LCF agree. That last check finds a minus sign hidden by a cell format.</li><li>Textbook formulas only: Barrass and Derrett, the UNECE draught survey code, the IMO codes. Calculated drafts to five decimals.</li><li>Day, Dusk and Night looks. Large numbers for tired eyes and gloves on deck.</li></ul>
+<h3 id="free-and-pro">Free and Pro</h3>
+<div class="tablewrap"><table class="plans"><tr><th></th><th class=c>Free</th><th class=c>Pro</th></tr><tr><td>Draft survey, initial and final, cargo figure</td><td class=c>✓</td><td class=c>✓</td></tr><tr><td>Stability (GM) and rolling period</td><td class=c>✓</td><td class=c>✓</td></tr><tr><td>Unit converter, help and formulas</td><td class=c>✓</td><td class=c>✓</td></tr><tr><td>Trimming, target draft, arrival drafts</td><td class=c>&nbsp;</td><td class=c>✓</td></tr><tr><td>Paste the hydrostatic table from Excel</td><td class=c>&nbsp;</td><td class=c>✓</td></tr><tr><td>PDF survey report, backup</td><td class=c>&nbsp;</td><td class=c>✓</td></tr><tr><td>Ships</td><td class=c>One ship of your own, plus the sample ship</td><td class=c>Any number</td></tr></table></div>
+<h2 id="price">Price</h2><div class="grid g2" style="margin:14px 0 8px">
+  <div class="card"><h3>TrimStab Pro</h3><div class="bigprice">USD 20</div><p>One payment, no subscription. Free updates. Two computers.</p><div class="paypal" data-item="loadbook"></div></div>
+  <div class="card"><h3>TrimStab Pro and PassPlan Pro</h3><div class="bigprice">USD 35</div><p>Both together, one payment. <a href="../passplan/">About PassPlan</a></p><div class="paypal" data-item="bundle"></div></div>
 </div>
-
-<h2>Built to stop input mistakes</h2>
-<div class="grid c2">
-  <div class="card"><h3>Checks beside every box</h3><p>Port and starboard drafts that differ too much, an unusual hog or sag, a density that cannot be dock water, a negative constant: each is flagged next to the figure, never in a pop-up.</p></div>
-  <div class="card"><h3>Your hydrostatic table, checked</h3><p>Paste it straight from Excel. TrimStab refuses a draft entered twice or a displacement that does not rise, and checks that LCB and LCF agree, which catches a minus sign hidden by the cell format.</p></div>
-  <div class="card"><h3>Textbook formulas only</h3><p>Barrass &amp; Derrett, the UNECE draught survey code and the IMO codes. Calculated drafts to five decimals. The method is written out in the <a href="guide.html#method">guide</a>.</p></div>
-  <div class="card"><h3>Day, Dusk and Night</h3><p>Large numbers for tired eyes and gloves on deck, a black Night look for the bridge, and a big keypad on the phone.</p></div>
-</div>
-<div class="grid c2" style="margin-top:1rem">
-  <img class="shot" src="img/trim_two_dusk_desktop.png" alt="Trimming two holds: tonnes for each hold and the final drafts" loading="lazy" width="1366" height="900">
-  <img class="shot" src="img/home_ship_dusk_desktop.png" alt="TrimStab home with the ship card and tool tiles" loading="lazy" width="1366" height="768">
-</div>
-
-<h2 id="buy">Price</h2>
-<table class="plans">
-  <tr><th></th><th>Free</th><th>Pro</th></tr>
-  <tr><td>Draft survey, initial and final, cargo figure</td><td class="c">✓</td><td class="c">✓</td></tr>
-  <tr><td>Stability (GM) and rolling period</td><td class="c">✓</td><td class="c">✓</td></tr>
-  <tr><td>Unit converter, help and formulas</td><td class="c">✓</td><td class="c">✓</td></tr>
-  <tr><td>Trimming, target draft, arrival drafts</td><td class="c">-</td><td class="c">✓</td></tr>
-  <tr><td>Paste the hydrostatic table from Excel</td><td class="c">-</td><td class="c">✓</td></tr>
-  <tr><td>Grain forms, PDF reports, unlimited ships, backup</td><td class="c">-</td><td class="c">✓</td></tr>
-</table>
-<div class="grid c2" style="margin-top:1rem">
-  <div class="card">
-    <h3>TrimStab Pro</h3>
-    <div class="price">US$20</div>
-    <p>One payment, no subscription. Free updates for life. Two computers.</p>
-    <div class="paypal" data-item="loadbook" style="margin-top:1rem"></div>
-  </div>
-  <div class="card">
-    <h3>TrimStab Pro + PassPlan Pro</h3>
-    <div class="price">US$35</div>
-    <p>Both apps together, one payment. <a href="../passplan/">About PassPlan</a></p>
-    <div class="paypal" data-item="bundle" style="margin-top:1rem"></div>
-  </div>
-</div>
-<p class="note paynote" style="margin-top:.6rem"></p>
-<div class="card" style="margin-top:1rem">
-  <h3>How to pay, and after you pay</h3>
-  <p>Pay with PayPal, or with a debit or credit card (no PayPal account needed). Your licence key shows on the next page. Open TrimStab, go to Settings, Licence, Enter licence key. It needs internet once; after that TrimStab works offline. On Android, buy Pro inside the app through Google Play.</p>
-  <p style="margin-top:.8rem"><a href="thanks.html">Already paid? Get your key again</a></p>
-</div>
-
+<p class="paynote"></p>
+<p><strong>TrimStab Pro: USD 20.</strong> One payment, no subscription. Free updates for as long as TrimStab is made. Use it on two computers.</p>
+<p><strong>TrimStab Pro and PassPlan Pro together: USD 35.</strong> One payment.</p>
+<p>Pay with PayPal, or with a debit or credit card. No PayPal account is needed. Your licence key shows on the next page. In TrimStab open Settings, Licence, Enter licence key. It needs internet once; after that it works offline.</p>
+<p>A key bought here is for Windows. On Android, Pro will be bought inside the app, at the same USD 20.</p>
+<div class="btns" style="margin:18px 0 8px"><a class="btn ghost" href="../trimstab/thanks.html">Already paid? Get your key again</a></div>
 <h2 id="download">Download</h2>
-<div class="grid c2">
-  <div class="card"><h3>Windows 10 and 11</h3><p id="win">Version 1.2.1, 11 MB. <a class="btn primary" style="margin-top:.6rem" href="https://github.com/Trozovka/trimstab-releases/releases/download/v1.2.1/TrimStab-Setup-1.2.1.exe">Download for Windows</a></p><p class="note">If Windows shows "Windows protected your PC", press More info, then Run anyway. <a href="https://github.com/Trozovka/trimstab-releases/releases">All versions</a></p></div>
-  <div class="card"><h3>Android</h3><p>Coming to Google Play.</p></div>
-</div>
-
-<p class="note" style="margin-top:2rem">TrimStab is a cross-check. The class-approved loading computer and the ship's approved booklets remain the official tools.</p>
+<p>Windows 10 and 11: [Download for Windows] (version 1.2.1; size from the release).<br>If Windows shows "Windows protected your PC", press More info, then Run anyway. The installer is new, so Windows does not know it yet.<br>Android: coming to Google Play.</p>
+<div class="btns" style="margin:18px 0 8px"><a class="btn ghost" href="https://github.com/Trozovka/trimstab-releases/releases">All versions</a></div>
+<h3 id="common-questions">Common questions</h3>
+<details><summary>Can I use one licence on two computers?</summary><p>Yes. One licence is for one person on up to two computers at a time. To change computer, open Settings, Licence, Move to another computer.</p></details>
+<details><summary>Does it work offline?</summary><p>Yes. Everything works without internet. Pro needs internet once to activate. After that, once a year at most, open it with internet for a moment and the licence renews itself, free. If the ship has no internet for a whole year, Pro pauses until you open it once with internet. Your ship data is never affected.</p></details>
+<details><summary>Can I get a refund?</summary><p>Yes. If TrimStab does not work for your ship, ask within 14 days of payment and you get your money back. The licence is then switched off.</p></details>
+<details><summary>Is there an Android version?</summary><p>It is coming to Google Play. Until then TrimStab is for Windows 10 and 11.</p></details>
+<details><summary>How do I get updates?</summary><p>Press Check for updates in Settings. Updates are free for as long as TrimStab is made.</p></details>
+<details><summary>What data does TrimStab send?</summary><p>None of your ship data. Ship details, hydrostatic tables and surveys stay on your computer. The app goes online only to activate or renew the licence, when you press Check for updates, and when you send a suggestion. See the Privacy page.</p></details>
+<details><summary>My booklet measures positions forward of midships. Can I still use it?</summary><p>Yes. TrimStab works in metres from midships, plus aft. If your booklet uses plus forward, tick that box once when you add the ship and TrimStab converts everything you enter.</p></details>
+<details><summary>Which formulas does it use?</summary><p>Textbook ones: Barrass and Derrett, Ship Stability for Masters and Mates; the UNECE draught survey code; the IMO Intact Stability Code. The method is written out in the guide.</p></details>
+<details><summary>How do I report a problem or ask for a feature?</summary><p>In the app, open Settings, Suggest an improvement. Or write to <a href="mailto:hello@captainmunar.com">hello@captainmunar.com</a>.</p></details>
+<p class="note">TrimStab is a cross-check. The approved loading computer and the ship's approved booklets remain the official tools.</p></div></div></section>
 </main>
-<footer>
-  TrimStab by <a href="../">Capt. John Winsome Munar</a>, Master Mariner ·
-  <a href="guide.html">Guide</a> · <a href="terms.html">Terms and refunds</a> · <a href="privacy.html">Privacy</a>
-<br>Find me: <a href="https://www.facebook.com/profile.php?id=61594726676574" rel="me noopener" target="_blank">Facebook (books page)</a> · <a href="https://www.instagram.com/johnwinsomemunar" rel="me noopener" target="_blank">Instagram</a> · <a href="https://www.linkedin.com/in/john-winsome-munar-b24302368" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://www.youtube.com/@johnwinsomemunar" rel="me noopener" target="_blank">YouTube</a> · <a href="https://www.tiktok.com/@trozovka" rel="me noopener" target="_blank">TikTok</a> · <a href="https://github.com/Trozovka" rel="me noopener" target="_blank">GitHub</a></footer>
+<footer><div class="wrap">
+  <div class="cols"><a href="../software/">Software</a><a href="../books/">Books</a><a href="../writings/">Writings</a><a href="../about/">About</a><a href="../contact/">Contact</a><a href="../terms/">Terms and refunds</a><a href="../privacy/">Privacy</a></div>
+  <div>&copy; 2026 John Winsome Munar. No cookies, no tracking, no advertising.</div>
+</div></footer>
 <script src="pay.js"></script>
 </body>
 </html>

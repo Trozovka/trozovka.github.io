@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>seafarer-route and seafarer-ais: open-source Rust libraries</title>
+<meta name="description" content="Sea route and distance between two positions, and an AIS decoder that follows one ship. Free and open source, MIT or Apache 2.0, written in Rust.">
+<link rel="canonical" href="https://captainmunar.com/open-source/">
+<meta property="og:title" content="seafarer-route and seafarer-ais: open-source Rust libraries">
+<meta property="og:description" content="Sea route and distance between two positions, and an AIS decoder that follows one ship. Free and open source, MIT or Apache 2.0, written in Rust.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://captainmunar.com/open-source/">
+<meta name="theme-color" content="#004d40">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><b>Capt. John Winsome Munar</b><small>Master Mariner</small></a>
+  <nav class="nav" aria-label="Main"><a href="../software/" aria-current=page>Software</a><a href="../books/">Books</a><a href="../writings/">Writings</a><a href="../about/">About</a><a class="cta" href="../software/">Downloads</a></nav>
+</div></header>
+<main>
+<div class="hero small"><div class="wrap"><h1>Open source</h1><p class="lead">Two small libraries I wrote for my own apps, free for anyone to use under the MIT or Apache 2.0 licence, your choice. Both are written in Rust with no other dependencies.</p></div></div>
+<section style="padding-top:8px"><div class="wrap"><div class="prose"><h2 id="seafarer-route-sea-route-and-distance">seafarer-route: sea route and distance</h2>
+<h3 id="for-seafarers">For seafarers</h3>
+<p>Give it two positions and it gives back a route along the shipping lanes, with the turning points and the distance in nautical miles. Tell it to avoid Suez and it finds the way round the Cape. Singapore to Rotterdam comes out at about 8,410 miles via Suez, and about 11,860 miles via the Cape. PassPlan's Port to port tool is built on it.</p>
+<p>Use it for a first distance: an ETA, a bunker estimate, a voyage estimate, or the start of a passage plan. It reads on the long side, never short of the great circle. Checked against published distance tables it was about 1 to 1.3% long on canal and coastal routes, and up to about 6% long across open ocean.</p>
+<p>It does not know your draft, the depths, traffic separation schemes, ice, weather or war risk areas. Every waypoint must be checked and moved on the chart by the navigator.</p>
+<p>Passes you can avoid: Bab el Mandeb, Bering, Corinth, Dover, Gibraltar, Kiel, Magellan, Malacca, Panama, Suez, and the two Arctic passages (avoided unless you ask for them).</p>
+<h3 id="for-developers">For developers</h3>
+<ul><li>Network: the Eurostat SeaRoute "MARNET plus" lanes at 20 km resolution, compiled in as a 580 KB file. The lane data keeps its own licence (EUPL-1.2).</li><li>Search: Dijkstra with a binary heap. About 10 ms and 6 MB for Singapore to Rotterdam on a laptop.</li><li>Distances are great circle on the mean sphere. Waypoints thinned by Douglas-Peucker on cross-track distance.</li><li>Errors are values, nothing panics on user input. No unsafe code, no network access.</li><li>Tested against the distance figures above.</li><li>Limits: lanes are two-way (no traffic separation), no depths or canal size limits, network base from 2000 with later European additions.</li></ul>
+<div class="btns" style="margin:18px 0 8px"><a class="btn primary" href="https://github.com/Trozovka/seafarer-route">On GitHub</a></div>
+<h2 id="seafarer-ais-ais-decoder-that-follows-one-ship">seafarer-ais: AIS decoder that follows one ship</h2>
+<h3 id="for-seafarers">For seafarers</h3>
+<p>The AIS on the bridge puts out lines of text. This library reads them and tells you what they say: which ship, where she is, her speed and course, and from the voyage data her name, size, draft, destination and the ETA her officer typed in.</p>
+<p>Give it one MMSI and it ignores every other ship. No screen full of targets.</p>
+<p>Good to know: destination and ETA are typed by hand on each ship, so they are often short forms and often out of date. A value the ship did not send shows as "-", never as a guess. AIS does not send the year of the ETA.</p>
+<p>It is a building block for other programs. It has no chart and no window.</p>
+<h3 id="for-developers">For developers</h3>
+<ul><li>Decodes message types 1, 2, 3 and 18 (positions), 5, 19 and 24 (static and voyage data). Others return type and MMSI only.</li><li>Checks the checksum, joins multi-part messages, skips tag blocks, accepts !AIVDO as well as !AIVDM.</li><li>The MMSI filter runs before decoding, so unwanted ships cost almost nothing.</li><li>"Not available" values from ITU-R M.1371 come out as None, never as numbers.</li><li>No dependencies, no unsafe code, no network, no clock. 11 tests on real sentences, checked against an independent decoder.</li></ul>
+<div class="btns" style="margin:18px 0 8px"><a class="btn primary" href="https://github.com/Trozovka/seafarer-ais">On GitHub</a></div>
+<p class="note">seafarer-route gives planning distances only, not for navigation. seafarer-ais is not a collision-avoidance tool; the AIS display and the radar on the bridge remain the tools for that.</p></div></div></section>
+</main>
+<footer><div class="wrap">
+  <div class="cols"><a href="../software/">Software</a><a href="../books/">Books</a><a href="../writings/">Writings</a><a href="../about/">About</a><a href="../contact/">Contact</a><a href="../terms/">Terms and refunds</a><a href="../privacy/">Privacy</a></div>
+  <div>&copy; 2026 John Winsome Munar. No cookies, no tracking, no advertising.</div>
+</div></footer>
+</body>
+</html>
