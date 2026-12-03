@@ -30,7 +30,9 @@ const server = 'https://loadbook-licence.vercel.app';
 const q = new URLSearchParams(location.search);
 const $ = (id) => document.getElementById(id);
 $('ref').value = q.get('ref') || '';
-$('email').value = q.get('email') || '';
+let paid = '';
+try { paid = sessionStorage.getItem('payEmail') || ''; sessionStorage.removeItem('payEmail'); } catch (e) { /* type it in the box */ }
+$('email').value = paid;
 async function claim(tries) {
   const r = await fetch(`${server}/api/claim`, { method: 'POST', headers: { 'content-type': 'application/json' },
     body: JSON.stringify({ orderRef: $('ref').value.trim(), email: $('email').value.trim() }) });

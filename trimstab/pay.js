@@ -15,9 +15,8 @@ const thanks = new URL('thanks.html', document.currentScript.src).href;
 const boxes = document.querySelectorAll('.paypal[data-item]');
 const say = (text) => document.querySelectorAll('.paynote').forEach((n) => { n.textContent = text; });
 
-if (!CFG.paypalClientId) {
-  say('Online payment opens very soon. The free version is ready to download now.');
-} else {
+// With no client id the page itself says that Pro is not on sale yet.
+if (CFG.paypalClientId) {
   const s = document.createElement('script');
   s.src = `https://www.paypal.com/sdk/js?client-id=${encodeURIComponent(CFG.paypalClientId)}&currency=${CFG.currency}&intent=capture`;
   s.onload = () => boxes.forEach((box) => {
@@ -32,7 +31,9 @@ if (!CFG.paypalClientId) {
       onApprove: async (data, actions) => {
         const order = await actions.order.capture();
         const email = order?.payer?.email_address || '';
-        location.href = `${thanks}?ref=${encodeURIComponent(data.orderID)}&email=${encodeURIComponent(email)}`;
+        // The buyer's email is handed over inside the browser, never in the web address.
+        try { sessionStorage.setItem('payEmail', email); } catch (e) { /* the key page then asks for it */ }
+        location.href = `${thanks}?ref=${encodeURIComponent(data.orderID)}`;
       },
       onError: () => say('PayPal could not finish the payment. Nothing was charged. Please try again.'),
     }).render(box);

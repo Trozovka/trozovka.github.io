@@ -11,6 +11,12 @@
 <meta property="og:description" content="How Master Mariner John Winsome Munar replaced a pile of linked spreadsheets with one checked Excel workbook for the Master's monthly general account: crew wages, allotments, cash advances, bonded store and cash, with plain formulas and visible checks.">
 <meta property="og:url" content="https://captainmunar.com/masters-general-account.html">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://captainmunar.com/img/command-in-narrow-waters-cover.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://captainmunar.com/img/command-in-narrow-waters-cover.jpg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"The Master's General Account in One Workbook: how I turned a pile of linked spreadsheets into one checked Excel file",
  "description":"How Master Mariner John Winsome Munar replaced a pile of linked spreadsheets with one checked Excel workbook for the Master's monthly general account: crew wages, allotments, cash advances, bonded store and cash, with plain formulas and visible checks.","datePublished":"2026-11-20","inLanguage":"en",
@@ -38,11 +44,18 @@
   th { background:var(--card); }
   hr { border:0; border-top:1px solid var(--border); margin:2rem 0; }
   .back { display:inline-block; margin-bottom:1rem; }
+  .sitenav { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.5rem 1rem; margin:0 0 1.6rem; padding-bottom:.9rem; border-bottom:1px solid var(--border); }
+  .sitenav .brand { display:flex; flex-direction:column; line-height:1.15; text-decoration:none; color:var(--ink); }
+  .sitenav .brand b { font-size:1.02rem; }
+  .sitenav .brand small { font-size:.7rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin-top:3px; }
+  .sitenav nav a { color:var(--ink); font-weight:600; font-size:.92rem; margin-left:1.2rem; text-decoration:none; }
+  .sitenav nav a:hover { text-decoration:underline; }
+  @media (max-width:560px) { .sitenav nav a { margin:0 1rem 0 0; } }
 </style>
 </head>
 <body>
 <main>
-<a class="back" href="https://captainmunar.com/">&larr; John Winsome Munar</a>
+<div class="sitenav"><a class="brand" href="./"><b>Capt. John Winsome Munar</b><small>Master Mariner</small></a><nav aria-label="Main"><a href="software/">Software</a><a href="books/">Books</a><a href="writings/" aria-current="page">Writings</a><a href="about/">About</a></nav></div>
 <h1>The Master's General Account in One Workbook</h1>
 <p class="sub"><strong>How I turned a pile of linked spreadsheets into one checked Excel file</strong></p>
 <p class="by">By <strong>John Winsome Munar</strong>, Master Mariner · November 2026 ·
@@ -50,8 +63,7 @@
 <p>Every month the Master sends the office a general account: crew wages, allotments
 to families, cash advances, bonded store sales, allowances paid in cash, and the
 cash left in the safe. Most companies give you an Excel form for it. Most Masters
-then build their own helper files around that form, because the form alone does
-not help you get the numbers right.</p>
+then build their own helper files around that form.</p>
 <p>I did the same for years. My helper files grew until they caused more mistakes
 than they prevented. This page explains what was wrong, what I changed, and the
 rules I now follow, so another Master (or a developer helping one) can do the same
@@ -340,11 +352,9 @@ file.</p>
 data into the new file, and require every line to match the old result <strong>to the
 cent</strong>. Wages, incomes, allotments, bonded, cash advances, the commission and the
 final cash balance.</p>
-<p>It matched on every line. Along the way the checks also showed two things the old
+<p>It matched on every line. Along the way the checks also showed something the old
 files had hidden: a crew member who left owing money (I had planted that one on
-purpose, to see if it would be caught), and two parts of the company form that
-disagreed with each other about that same person. Both would have been caught
-before sending.</p>
+purpose, to see if it would be caught). It would have been caught before sending.</p>
 <h2 id="11-the-excel-functions-i-used">11. The Excel functions I used</h2>
 <p>All available since Excel 2010, so they work on old office laptops:</p>
 <table>
@@ -403,9 +413,9 @@ if your company counts days, rounds or deducts differently, change the file to
 match them.</p>
 <hr />
 <p><strong>About the author.</strong> John Winsome Munar is a Master Mariner who builds
-practical software for seafarers, including WX weather apps for slow internet at sea,
-PocketMOB Alert (man-overboard alarm), PocketVDR (voyage data recorder) and OpenCPN
-GPS Server. More at <a href="https://captainmunar.com">captainmunar.com</a>.</p>
+software for seafarers, including WX weather apps for slow internet at sea,
+PocketMOBAlert (man-overboard alarm), PocketVDR (voyage data recorder) and GPS Server
+for OpenCPN. More at <a href="https://captainmunar.com">captainmunar.com</a>.</p>
 <p>Text © 2026 John Winsome Munar. Shared under
 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
 <p>Find me: <a href="https://www.facebook.com/profile.php?id=61594726676574" rel="me noopener" target="_blank">Facebook (books page)</a> · <a href="https://www.instagram.com/johnwinsomemunar" rel="me noopener" target="_blank">Instagram</a> · <a href="https://www.linkedin.com/in/john-winsome-munar-b24302368" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://www.youtube.com/@johnwinsomemunar" rel="me noopener" target="_blank">YouTube</a> · <a href="https://www.tiktok.com/@trozovka" rel="me noopener" target="_blank">TikTok</a> · <a href="https://github.com/Trozovka" rel="me noopener" target="_blank">GitHub</a></p>

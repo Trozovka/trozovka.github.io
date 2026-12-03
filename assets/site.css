@@ -189,7 +189,7 @@ details p{margin:10px 0 2px}
 @media (max-width:860px){.rform{grid-template-columns:1fr}.rout{grid-template-columns:1fr 1fr}.rout .big{font-size:32px}.routebox{padding:16px;border-radius:14px}}
 
 /* ---- the front page headline and facts ---- */
-h1.own{max-width:16ch;min-height:3.2em}
+h1.own{max-width:16ch}
 h1.own .rot{display:inline;color:var(--teal-deep);transition:opacity .35s ease,filter .35s ease}
 h1.own .rot.out{opacity:0;filter:blur(6px)}
 h1.own .dot{color:var(--orange)}
@@ -198,4 +198,7 @@ h1.own .dot{color:var(--orange)}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px;padding-top:26px;border-top:1px solid color-mix(in srgb,var(--ink) 16%,transparent)}
 .facts b{display:block;color:var(--ink);font-size:19px;letter-spacing:-.01em;line-height:1.25;margin-bottom:6px}
 .facts span{font-size:14.5px;color:var(--muted);line-height:1.45;display:block}
-@media (max-width:860px){.facts{grid-template-columns:1fr 1fr;gap:20px 16px;margin-top:32px}h1.own{min-height:4.3em}}
+@media (max-width:860px){.facts{grid-template-columns:1fr 1fr;gap:20px 16px;margin-top:32px}}
+
+/* ---- small book cover on the front page card ---- */
+.card .minicover{width:52px;height:auto;border-radius:3px;box-shadow:var(--shadow);margin:0 0 12px}

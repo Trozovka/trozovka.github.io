@@ -1,28 +1,39 @@
-# John Winsome Munar
+# John Winsome Munar, Master Mariner
 
-> Master Mariner from the Philippines who builds practical software for seafarers: offline-first
-> Android apps for ships with slow or no internet, small Windows tools, and plain-English write-ups.
+> Filipino Master Mariner who writes software and books for seafarers. The software works offline,
+> for ships with slow or no internet. Website: https://captainmunar.com
 
-## Apps for seafarers (Android)
-- [WX Free for Seafarers](https://github.com/Trozovka/wx-lite-for-cfarers): marine weather (wind, pressure, tropical cyclones) for slow satellite internet, 1-day forecast; WX Pro has 10 days.
-- [PocketMOB Alert Lite](https://github.com/Trozovka/pocketmobalert-lite): phone-to-phone man-overboard alert over Bluetooth, no internet needed.
-- [PocketVDR Lite](https://github.com/Trozovka/pocketvdr-lite): personal voyage data recorder that works offline.
-- [GPS Server for OpenCPN (Free)](https://github.com/Trozovka/gps-server-for-opencpn-free): turns a phone into a Wi-Fi NMEA 0183 GPS source for OpenCPN.
+## Windows programs for the ship
+- [TrimStab](https://captainmunar.com/trimstab/): trim and stability software for Masters and Chief Officers. Draft survey, trimming, arrival drafts and GM for bulk carriers, with the working shown. Free version; Pro is one payment.
+- [PassPlan](https://captainmunar.com/passplan/): navigation calculators for deck officers. Passage plan from the ECDIS route, port to port distance for about 3,800 ports, UKC and squat, tides, wheel-over, compass error, celestial. Most tools free; Pro is one payment.
+- [Draw a route between two ports](https://captainmunar.com/route/): PassPlan's route engine in the browser.
 
-## Windows tools
-- [Simple Sticky Notes](https://github.com/Trozovka/simple-sticky-notes): always-on-top desktop sticky notes.
+## Android apps for seafarers
+- [PocketVDR](https://github.com/Trozovka/pocketvdr-free): your own record of the voyage (position, speed, heading, time), with no internet.
+- [PocketMOBAlert](https://github.com/Trozovka/pocketmobalert-free): man-overboard alarm for two phones, by Bluetooth only.
+- [WX for Seafarers](https://github.com/Trozovka/wx-lite-for-cfarers): weather chart for the voyage (wind, pressure, tropical cyclones), made for slow internet at sea. Free shows 1 day, WX Pro 10 days.
+- [GPS Server for OpenCPN](https://github.com/Trozovka/gps-server-for-opencpn-free): the phone becomes the GPS for OpenCPN on a laptop, over Wi-Fi.
+- All four: https://captainmunar.com/android/
+
+## Open source
+- [seafarer-route](https://github.com/Trozovka/seafarer-route): sea route and distance between ports, in Rust.
+- [seafarer-ais](https://github.com/Trozovka/seafarer-ais): AIS decoder, in Rust.
+- More: https://captainmunar.com/open-source/
+
+## Other Windows tools, not maritime
+- [Simple Sticky Notes](https://github.com/Trozovka/simple-sticky-notes): sticky notes that stay on top. Free, open source.
 - Simple PDF Editor and Simple Photo & Video Resizer: https://trozovka.gumroad.com
 
 ## Books
-- [Command in Narrow Waters](https://captainmunar.com/command-in-narrow-waters.html): by Capt. John Winsome Munar, Master Mariner Guides book 1. Pilotage, self-pilotage, rivers, anchorages, under-keel clearance and squat, and the law and commerce of pilot waters. Paperback ISBN 9798142539861, Kindle.
+- [Command in Narrow Waters](https://captainmunar.com/books/): by Capt. John Winsome Munar, Master Mariner Guides book 1. Pilotage, self-pilotage, rivers, anchorages, under-keel clearance and squat, shiphandling, and the law and commerce of pilot waters. Paperback ISBN 9798142539861 (444 pages) and Kindle.
 
-## Writing
-- [Squat and Under-Keel Clearance: the Master's Quick Checks](https://captainmunar.com/squat-and-ukc.html): UKC budget, Barrass squat formulas, worked bar-crossing example, pitfalls, UKC sheet. Sample from Command in Narrow Waters.
-- [Weather by Email at Sea](https://captainmunar.com/weather-by-email-at-sea.html): getting a 10-day GRIB forecast and weather-fax style charts on a ship with only company email.
-- [The Master's General Account in One Workbook](https://captainmunar.com/masters-general-account.html): one checked Excel workbook for the ship Master's monthly account (crew wages, allotments, cash advances, bonded store, cash), plain formulas and visible checks.
-- [Android from WSL2](https://captainmunar.com/android-from-wsl2.html): controlling an Android phone from WSL2 on Windows (USB passthrough, wireless debugging, adb fixes).
+## Writings
+- [Squat and Under-Keel Clearance: the Master's Quick Checks](https://captainmunar.com/squat-and-ukc.html): UKC budget, Barrass squat formulas, a worked bar crossing. Adapted from Command in Narrow Waters.
+- [Weather by Email at Sea](https://captainmunar.com/weather-by-email-at-sea.html): GRIB files and weather fax charts by email on a ship with no internet browsing.
+- [The Master's General Account in One Workbook](https://captainmunar.com/masters-general-account.html): crew wages, allotments, cash advances and bonded store in one Excel file that checks itself.
+- [Android from WSL2](https://captainmunar.com/android-from-wsl2.html): adb, USB passthrough and wireless debugging from Ubuntu on Windows.
 
 ## Links
-- Website: https://captainmunar.com
+- About: https://captainmunar.com/about/
+- Contact: https://captainmunar.com/contact/ (hello@captainmunar.com)
 - GitHub: https://github.com/Trozovka
-- Shop: https://trozovka.gumroad.com

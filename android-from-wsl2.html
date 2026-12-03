@@ -11,6 +11,12 @@
 <meta property="og:description" content="How to control an Android phone from WSL2 on Windows: usbipd-win USB passthrough, wireless debugging behind a VPN firewall app, and fixing an adb server that freezes. By John Winsome Munar.">
 <meta property="og:url" content="https://captainmunar.com/android-from-wsl2.html">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://captainmunar.com/img/command-in-narrow-waters-cover.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://captainmunar.com/img/command-in-narrow-waters-cover.jpg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"Android from WSL2: USB, Wi-Fi, and the problems in between","description":"How to control an Android phone from WSL2 on Windows: usbipd-win USB passthrough, wireless debugging behind a VPN firewall app, and fixing an adb server that freezes. By John Winsome Munar.","datePublished":"2026-11-13","inLanguage":"en",
  "author":{"@type":"Person","name":"John Winsome Munar","alternateName":"Trozovka","jobTitle":"Master Mariner","url":"https://captainmunar.com/"},
@@ -36,11 +42,18 @@
   th { background:var(--card); }
   hr { border:0; border-top:1px solid var(--border); margin:2rem 0; }
   .back { display:inline-block; margin-bottom:1rem; }
+  .sitenav { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.5rem 1rem; margin:0 0 1.6rem; padding-bottom:.9rem; border-bottom:1px solid var(--border); }
+  .sitenav .brand { display:flex; flex-direction:column; line-height:1.15; text-decoration:none; color:var(--ink); }
+  .sitenav .brand b { font-size:1.02rem; }
+  .sitenav .brand small { font-size:.7rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin-top:3px; }
+  .sitenav nav a { color:var(--ink); font-weight:600; font-size:.92rem; margin-left:1.2rem; text-decoration:none; }
+  .sitenav nav a:hover { text-decoration:underline; }
+  @media (max-width:560px) { .sitenav nav a { margin:0 1rem 0 0; } }
 </style>
 </head>
 <body>
 <main>
-<a class="back" href="https://captainmunar.com/">&larr; John Winsome Munar</a>
+<div class="sitenav"><a class="brand" href="./"><b>Capt. John Winsome Munar</b><small>Master Mariner</small></a><nav aria-label="Main"><a href="software/">Software</a><a href="books/">Books</a><a href="writings/" aria-current="page">Writings</a><a href="about/">About</a></nav></div>
 <h1>Android from WSL2</h1>
 <p class="sub"><strong>Controlling an Android phone from WSL2 on Windows: USB, Wi-Fi, and the problems in between</strong></p>
 <p class="by">By <strong>John Winsome Munar</strong>, Master Mariner · November 2026 · <a href="https://github.com/Trozovka/android-from-wsl2">Also on GitHub</a></p>
@@ -253,7 +266,7 @@ was running my command (its command line contained the same words) and killed it
 <li><strong>Write it down.</strong> Next time this takes five minutes instead of an afternoon.</li>
 </ul>
 <hr />
-<p><strong>About the author.</strong> John Winsome Munar is a Master Mariner who builds practical
+<p><strong>About the author.</strong> John Winsome Munar is a Master Mariner who builds
 software for seafarers. More at <a href="https://captainmunar.com">captainmunar.com</a>.</p>
 <p>Text © 2026 John Winsome Munar. Shared under
 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: you may share and adapt it with credit.</p>

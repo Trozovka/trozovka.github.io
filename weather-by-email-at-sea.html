@@ -11,6 +11,12 @@
 <meta property="og:description" content="How Master Mariner John Winsome Munar gets a 10-day marine weather forecast (GRIB files and weather fax style charts, GFS and ECMWF) on a tramp ship with email only.">
 <meta property="og:url" content="https://captainmunar.com/weather-by-email-at-sea.html">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://captainmunar.com/img/command-in-narrow-waters-cover.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://captainmunar.com/img/command-in-narrow-waters-cover.jpg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"Weather by Email at Sea: how I get a 10-day forecast on a ship with email only",
  "description":"How Master Mariner John Winsome Munar gets a 10-day marine weather forecast (GRIB files and weather fax style charts, GFS and ECMWF) on a tramp ship with email only.","datePublished":"2026-11-11","inLanguage":"en",
@@ -38,11 +44,18 @@
   th { background:var(--card); }
   hr { border:0; border-top:1px solid var(--border); margin:2rem 0; }
   .back { display:inline-block; margin-bottom:1rem; }
+  .sitenav { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.5rem 1rem; margin:0 0 1.6rem; padding-bottom:.9rem; border-bottom:1px solid var(--border); }
+  .sitenav .brand { display:flex; flex-direction:column; line-height:1.15; text-decoration:none; color:var(--ink); }
+  .sitenav .brand b { font-size:1.02rem; }
+  .sitenav .brand small { font-size:.7rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin-top:3px; }
+  .sitenav nav a { color:var(--ink); font-weight:600; font-size:.92rem; margin-left:1.2rem; text-decoration:none; }
+  .sitenav nav a:hover { text-decoration:underline; }
+  @media (max-width:560px) { .sitenav nav a { margin:0 1rem 0 0; } }
 </style>
 </head>
 <body>
 <main>
-<a class="back" href="https://captainmunar.com/">&larr; John Winsome Munar</a>
+<div class="sitenav"><a class="brand" href="./"><b>Capt. John Winsome Munar</b><small>Master Mariner</small></a><nav aria-label="Main"><a href="software/">Software</a><a href="books/">Books</a><a href="writings/" aria-current="page">Writings</a><a href="about/">About</a></nav></div>
 <h1>Weather by Email at Sea</h1>
 <p class="sub"><strong>How I get a 10-day weather forecast on a ship with email only</strong></p>
 <p class="by">By <strong>John Winsome Munar</strong>, Master Mariner · November 2026 ·
@@ -84,7 +97,7 @@ change it when a low or a typhoon is coming.</p>
 <ul>
 <li>a weather fax, though a fax chart is not always available at sea,</li>
 <li>routing advice on board, beside which I wanted my own forecast as a second opinion,</li>
-<li>email on the bridge PC, and nothing else from shore,</li>
+<li>email, and nothing else from shore,</li>
 <li>some internet on my own phone now and then, which a normal weather website uses up quickly.</li>
 </ul>
 <p>Apps like Windy and Ventusky are excellent, but they need a real internet
@@ -422,7 +435,7 @@ the estimated ship position, so a page is never confused with another day.</p>
 <li><strong>Ask IT once</strong> to allow the sender and the attachment types (.grb2, .png).</li>
 </ul>
 <h2 id="14-sending-orders-from-the-ship">14. Sending orders from the ship</h2>
-<p>At sea my laptop has no internet. Email runs on the bridge PC, and my phone has little data to spare. So the tool to write commands
+<p>At sea my laptop has no internet, and my phone has little data to spare. So the tool to write commands
 must work <strong>completely offline</strong>.</p>
 <p><strong>The planner page.</strong> A single HTML file that runs in any browser with no
 internet. It has:</p>
@@ -435,8 +448,7 @@ internet. It has:</p>
 </ul>
 <p>It checks the input (minutes must be below 60, ETAs must go forward in time,
 and so on) and then either opens the email app with the message ready, or copies
-the message so I can paste it into any email program, including the company
-email on the bridge PC.</p>
+the message so I can paste it into any email program.</p>
 <p><strong>The phone app.</strong> On Android I wrapped the same page in a tiny app. It
 <strong>requests no permissions at all</strong>, not even internet. It only hands the
 finished message to the phone's email app (or the clipboard). The message is a
@@ -457,8 +469,7 @@ It needs internet only to download them, and I get them by email instead.</p>
 which needs no root) with two modes:</p>
 <ul>
 <li><strong>At sea:</strong> only a short list of apps may use the ship's Wi-Fi: email, a couple
-  of browsers, my navigation and weather tools, and the few banking apps I need
-  even in the middle of the ocean. Everything else is blocked on Wi-Fi.
+  of browsers, and my navigation and weather tools. Everything else is blocked on Wi-Fi.
   Mobile data is left open for local SIM cards in port.</li>
 <li><strong>At home:</strong> everything is allowed, only ads and known-bad sites are blocked.</li>
 </ul>
@@ -495,8 +506,7 @@ minutes), and a normal free email account is the mailbox.</p>
   company" decided half of the design.</li>
 <li><strong>Test the simplest option before building.</strong> For many ships Saildocs alone is
   enough.</li>
-<li><strong>Redundancy is seamanship.</strong> Two models, two delivery routes (company email
-  and personal email), two ways to view (GRIB and pictures).</li>
+<li><strong>Redundancy is seamanship.</strong> Two models, two ways to view (GRIB and pictures).</li>
 <li><strong>Keep positions out of code and logs.</strong> The mailbox holds the state; the code
   holds no ship data.</li>
 <li><strong>Small details bite.</strong> Longitude conventions (0 to 360 against −180 to 180),
@@ -514,8 +524,8 @@ Always use your own judgement as a seafarer.</p>
 GDACS (UN/EC). NHC (NOAA).</p>
 <hr />
 <p><strong>About the author.</strong> John Winsome Munar is a Master Mariner who
-builds practical software for seafarers, including WX weather apps for slow
-ship internet, PocketMOB Alert (man-overboard alarm), PocketVDR (voyage data
+builds software for seafarers, including WX weather apps for slow
+ship internet, PocketMOBAlert (man-overboard alarm), PocketVDR (voyage data
 recorder) and GPS Server for OpenCPN. More at <a href="https://captainmunar.com">captainmunar.com</a>.</p>
 <p>Text © 2026 John Winsome Munar. Shared under
 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: you may share and

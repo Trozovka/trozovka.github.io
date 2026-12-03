@@ -10,6 +10,15 @@
 <meta property="og:description" content="Software for the bridge and the cargo office, and a book for ship Masters, by John Winsome Munar, Master Mariner. Works offline at sea.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://captainmunar.com/">
+<meta property="og:site_name" content="Capt. John Winsome Munar, Master Mariner">
+<meta property="og:image" content="https://captainmunar.com/img/share-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="John Winsome Munar, Master Mariner: software and books">
+<meta name="twitter:description" content="Software for the bridge and the cargo office, and a book for ship Masters, by John Winsome Munar, Master Mariner. Works offline at sea.">
+<meta name="twitter:image" content="https://captainmunar.com/img/share-card.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#004d40">
 <link rel="stylesheet" href="assets/site.css">
 <meta name="google-site-verification" content="Q_-6vrK2OgxY3Ue5BBkvKU7RiI-siMvXet_Ax8VwKnU">
@@ -18,12 +27,12 @@
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="./"><b>Capt. John Winsome Munar</b><small>Master Mariner</small></a>
-  <nav class="nav" aria-label="Main"><a href="software/">Software</a><a href="books/">Books</a><a href="writings/">Writings</a><a href="about/">About</a><a class="cta" href="software/">Downloads</a></nav>
+  <nav class="nav" aria-label="Main"><a href="software/">Software</a><a href="books/">Books</a><a href="writings/">Writings</a><a href="about/">About</a></nav>
 </div></header>
 <main>
 <div class="hero"><div class="wrap">
   <div class="eyebrow">Made by a ship's Master, for seafarers</div>
-  <h1 class="own">Your own <span class="rot" id="rot" data-words="trim and stability software|passage plan and navigation calculators|VDR in your pocket|weather chart for slow internet|man-overboard alarm|and more">trim and stability software</span><span class="dot">.</span></h1>
+  <h1 class="own">A Master's own <span class="rot">tools, shared</span><span class="dot">.</span></h1>
   <p class="lead">Apps for the ship's work, on your own laptop and phone. All of them work with no internet.</p>
   <div class="btns"><a class="btn primary" href="software/">Software</a><a class="btn ghost" href="books/">Books</a></div>
   <div class="facts">
@@ -85,7 +94,7 @@
   <h2>Books, writings and other work</h2>
   <p class="sub">The sea comes first here. My other software sits in its own corner, so nothing gets mixed up.</p>
   <div class="grid g4">
-    <div class="card"><span class=tag>Books</span><h3>Master Mariner Guides</h3><p>A series for ship Masters. Book 1, Command in Narrow Waters, is out now.</p><a class="more" href="books/">Books &rarr;</a></div>
+    <div class="card"><span class=tag>Books</span><img class="minicover" loading="lazy" width="104" height="149" src="img/command-in-narrow-waters-cover.jpg" alt="Cover of Command in Narrow Waters"><h3>Master Mariner Guides</h3><p>A series for ship Masters. Book 1, Command in Narrow Waters, is out now.</p><a class="more" href="books/">Books &rarr;</a></div>
     <div class="card"><span class=tag>Writings</span><h3>Articles</h3><p>Squat and UKC worked through, weather by email at sea, the Master&#39;s general account.</p><a class="more" href="writings/">Read &rarr;</a></div>
     <div class="card"><span class=tag>Not maritime</span><h3>Other tools</h3><p>Small Windows programs for everyday work: sticky notes, a PDF editor, a photo and video resizer.</p><a class="more" href="software/#other">Other tools &rarr;</a></div>
     <div class="card"><span class=tag>About</span><h3>Who I am</h3><p>A Filipino Master Mariner with nearly twenty years at sea, and why I build these tools.</p><a class="more" href="about/">About &rarr;</a></div>
@@ -112,18 +121,6 @@
       'V in knots, Cb the block coefficient. Barrass, simplified.';
   }
   v.addEventListener('input',f);cb.addEventListener('input',f);f();
-})();
-</script>
-<script>
-// The changing words in the headline. With "reduce motion" set, they stay still.
-(function(){
-  var el=document.getElementById('rot');if(!el)return;
-  var w=el.getAttribute('data-words').split('|'),i=0;
-  if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-  setInterval(function(){
-    el.classList.add('out');
-    setTimeout(function(){i=(i+1)%w.length;el.textContent=w[i];el.classList.remove('out')},380);
-  },2600);
 })();
 </script>
 </body>
