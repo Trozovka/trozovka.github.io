@@ -74,7 +74,7 @@
   <div class="cols"><a href="../software/">Software</a><a href="../books/">Books</a><a href="../writings/">Writings</a><a href="../about/">About</a><a href="../contact/">Contact</a><a href="../terms/">Terms and refunds</a><a href="../privacy/">Privacy</a></div>
   <div>&copy; 2026 John Winsome Munar. No cookies, no tracking, no advertising.</div>
 </div></footer>
-<script src="route.js"></script>
+<script src="route.js?v=2"></script>
 <script>(function(){
   var $=function(i){return document.getElementById(i)},pick={from:null,to:null},ready=false;
   function say(t){$('msg').textContent=t||''}
@@ -287,7 +287,7 @@
     var av=[].slice.call(document.querySelectorAll('.avoid input:checked')).map(function(c){return c.value}).join(',');
     var r=JSON.parse(seaRoute(pick.from.lat,pick.from.lon,pick.to.lat,pick.to.lon,av));
     if(r.error){say(r.error);return}
-    route=makeRoute(r.wps,shortName(pick.from.label),shortName(pick.to.label));
+    route=makeRoute(r.wps||r.points,shortName(pick.from.label),shortName(pick.to.label));
     size();fit();
     var still=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches,ms=still?0:1800,t0=performance.now(),me=++run;
     (function tick(now){
