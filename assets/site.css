@@ -183,10 +183,14 @@ details p{margin:10px 0 2px}
 .rout{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:14px;margin:20px 0 6px}
 .rout .big{font-size:40px;font-weight:750;color:#69f0ae;letter-spacing:-.02em;line-height:1.1;font-variant-numeric:tabular-nums}
 .rout .mid{font-size:21px;font-weight:650;font-variant-numeric:tabular-nums}
-#map{width:100%;height:auto;display:block;margin-top:8px;background:#0f1c22;border-radius:12px}
-#land{fill:#2f4650;stroke:#3d5a66;stroke-width:.25}
-#track{stroke:#ffb74d;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
-#pa,#pb{fill:#69f0ae;stroke:#0f1c22;stroke-width:.5}
+.mapwrap{position:relative;margin-top:8px;border-radius:12px;overflow:hidden;background:#0f1c22}
+#map{width:100%;height:420px;display:block;touch-action:none;cursor:grab;outline-offset:-2px}
+#map.drag{cursor:grabbing}
+.mapbtns{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:8px}
+.mapbtns button{width:40px;height:40px;border-radius:50%;border:1px solid #cfd8dc;background:#fff;color:#16242b;font:inherit;font-size:22px;line-height:1;display:grid;place-items:center;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.35);padding:0}
+.mapbtns button:hover{background:#e0f2f1}
+.mapnote{position:absolute;left:8px;bottom:8px;background:rgba(22,36,43,.85);color:#cfd8dc;font-size:12.5px;padding:3px 8px;border-radius:4px;pointer-events:none}
+.maphint{color:#90a4ae;font-size:13.5px;margin:8px 0 0}
 .msg{color:#ffb74d;font-size:14.5px;min-height:1.2em;margin:8px 0 0}
 @media (max-width:860px){.rform{grid-template-columns:1fr}.rout{grid-template-columns:1fr 1fr}.rout .big{font-size:32px}.routebox{padding:16px;border-radius:14px}}
 
