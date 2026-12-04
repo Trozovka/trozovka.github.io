@@ -1,3 +1,7 @@
+/* IBM Plex, packed with the site (SIL Open Font License, see /fonts/OFL.txt). No outside files. */
+@font-face { font-family:"IBM Plex Sans"; font-style:normal; font-weight:400; font-display:swap; src:url("/fonts/IBMPlexSans-Regular.woff2") format("woff2"); }
+@font-face { font-family:"IBM Plex Sans"; font-style:normal; font-weight:600; font-display:swap; src:url("/fonts/IBMPlexSans-SemiBold.woff2") format("woff2"); }
+@font-face { font-family:"IBM Plex Mono"; font-style:normal; font-weight:400; font-display:swap; src:url("/fonts/IBMPlexMono-Regular.woff2") format("woff2"); }
 /* TrimStab website: same tokens as the app (Dusk / Day), IBM Plex. */
 :root {
   --bg:#F2F4F7; --surface:#FFFFFF; --border:#D5DBE3; --ink:#0B1220; --muted:#3D4A5C;
