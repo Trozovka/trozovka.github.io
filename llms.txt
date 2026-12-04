@@ -22,7 +22,8 @@
 
 ## Other Windows tools, not maritime
 - [Simple Sticky Notes](https://github.com/Trozovka/simple-sticky-notes): sticky notes that stay on top. Free, open source.
-- Simple PDF Editor and Simple Photo & Video Resizer: https://trozovka.gumroad.com
+- [Simple PDF Editor](https://github.com/Trozovka/simple-pdf-editor-releases): merge, split, compress and edit PDF files. Free, with a one-time Pro.
+- [Simple Photo & Video Resizer](https://github.com/Trozovka/simple-photo-video-resizer-releases): make photos and videos smaller. Free, with a one-time Pro.
 
 ## Books
 - [Command in Narrow Waters](https://captainmunar.com/books/): by Capt. John Winsome Munar, Master Mariner Guides book 1. Pilotage, self-pilotage, rivers, anchorages, under-keel clearance and squat, shiphandling, and the law and commerce of pilot waters. Paperback ISBN 9798142539861 (444 pages) and Kindle.
