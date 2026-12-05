@@ -305,5 +305,7 @@
   $('go').addEventListener('click',draw);
 })();
 </script>
+<div id="mailnote" role="status" aria-live="polite" hidden>Your mail app is opening with my address filled in. Write your message there and press Send.</div>
+<script>(function(){var n=document.getElementById('mailnote'),t;document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="mailto:"]');if(!a)return;n.hidden=false;clearTimeout(t);t=setTimeout(function(){n.hidden=true},9000)})})();</script>
 </body>
 </html>
