@@ -6,21 +6,23 @@ TITLE:Master Mariner. Software developer. Author.
 EMAIL;TYPE=INTERNET,WORK:hello@captainmunar.com
 item1.URL:https://captainmunar.com
 item1.X-ABLabel:Website
-item2.URL:https://www.facebook.com/profile.php?id=61594726676574
-item2.X-ABLabel:Facebook
-item3.URL:https://www.instagram.com/johnwinsomemunar
-item3.X-ABLabel:Instagram
-item4.URL:https://www.youtube.com/@johnwinsomemunar
-item4.X-ABLabel:YouTube
-item5.URL:https://www.tiktok.com/@trozovka
-item5.X-ABLabel:TikTok
-item6.URL:https://github.com/Trozovka
-item6.X-ABLabel:GitHub
-item7.URL:https://www.goodreads.com/captainmunar
-item7.X-ABLabel:Goodreads
-item8.URL:https://www.amazon.com/dp/B0HRVX9W2P
-item8.X-ABLabel:Book: Command in Narrow Waters
-item9.URL:https://www.amazon.com/dp/B0HTP4XBYQ
-item9.X-ABLabel:Book: Signed by the Master
+item2.URL:https://www.linkedin.com/in/john-winsome-munar-b24302368
+item2.X-ABLabel:LinkedIn
+item3.URL:https://www.facebook.com/profile.php?id=61594726676574
+item3.X-ABLabel:Facebook
+item4.URL:https://www.instagram.com/johnwinsomemunar
+item4.X-ABLabel:Instagram
+item5.URL:https://www.youtube.com/@johnwinsomemunar
+item5.X-ABLabel:YouTube
+item6.URL:https://www.tiktok.com/@trozovka
+item6.X-ABLabel:TikTok
+item7.URL:https://github.com/Trozovka
+item7.X-ABLabel:GitHub
+item8.URL:https://www.goodreads.com/captainmunar
+item8.X-ABLabel:Goodreads
+item9.URL:https://www.amazon.com/dp/B0HRVX9W2P
+item9.X-ABLabel:Book: Command in Narrow Waters
+item10.URL:https://www.amazon.com/dp/B0HTP4XBYQ
+item10.X-ABLabel:Book: Signed by the Master
 NOTE:Master Mariner. Software for seafarers and books for ship Masters.
 END:VCARD
