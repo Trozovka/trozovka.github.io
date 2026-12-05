@@ -1,0 +1,26 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Munar;John Winsome;;Capt.;
+FN:Capt. John Winsome Munar
+TITLE:Master Mariner. Software developer. Author.
+EMAIL;TYPE=INTERNET,WORK:hello@captainmunar.com
+item1.URL:https://captainmunar.com
+item1.X-ABLabel:Website
+item2.URL:https://www.facebook.com/profile.php?id=61594726676574
+item2.X-ABLabel:Facebook
+item3.URL:https://www.instagram.com/johnwinsomemunar
+item3.X-ABLabel:Instagram
+item4.URL:https://www.youtube.com/@johnwinsomemunar
+item4.X-ABLabel:YouTube
+item5.URL:https://www.tiktok.com/@trozovka
+item5.X-ABLabel:TikTok
+item6.URL:https://github.com/Trozovka
+item6.X-ABLabel:GitHub
+item7.URL:https://www.goodreads.com/captainmunar
+item7.X-ABLabel:Goodreads
+item8.URL:https://www.amazon.com/dp/B0HRVX9W2P
+item8.X-ABLabel:Book: Command in Narrow Waters
+item9.URL:https://www.amazon.com/dp/B0HTP4XBYQ
+item9.X-ABLabel:Book: Signed by the Master
+NOTE:Master Mariner. Software for seafarers and books for ship Masters.
+END:VCARD
