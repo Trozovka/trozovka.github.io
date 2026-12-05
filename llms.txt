@@ -9,10 +9,10 @@
 - [Draw a route between two ports](https://captainmunar.com/route/): PassPlan's route engine in the browser.
 
 ## Android apps for seafarers
-- [PocketVDR](https://github.com/Trozovka/pocketvdr-free): your own record of the voyage (position, speed, heading, time), with no internet.
-- [PocketMOBAlert](https://github.com/Trozovka/pocketmobalert-free): man-overboard alarm for two phones, by Bluetooth only.
+- [PocketVDR](https://github.com/Trozovka/pocketvdr): your own record of the voyage (position, speed, heading, time), with no internet.
+- [PocketMOBAlert](https://github.com/Trozovka/pocketmobalert): man-overboard alarm for two phones, by Bluetooth only.
 - [WX for Seafarers](https://github.com/Trozovka/wx-lite-for-cfarers): weather chart for the voyage (wind, pressure, tropical cyclones), made for slow internet at sea. Free shows 1 day, WX Pro 10 days.
-- [GPS Server for OpenCPN](https://github.com/Trozovka/gps-server-for-opencpn-free): the phone becomes the GPS for OpenCPN on a laptop, over Wi-Fi.
+- [GPS Server for OpenCPN](https://github.com/Trozovka/gps-server-for-opencpn): the phone becomes the GPS for OpenCPN on a laptop, over Wi-Fi.
 - All four: https://captainmunar.com/android/
 
 ## Open source
