@@ -21,7 +21,7 @@
 - More: https://captainmunar.com/open-source/
 
 ## Other Windows tools, not maritime
-- [Kantan Notes](https://github.com/Trozovka/kantan-notes): sticky notes that stay on top. Free, open source.
+- [Munar Notes](https://github.com/Trozovka/munar-notes): notes that stay on your desktop. Free, open source.
 - [Kantan PDF](https://github.com/Trozovka/simple-pdf-editor-releases): merge, split, compress and edit PDF files. Free, with a one-time Pro.
 - [Simple Photo & Video Resizer](https://github.com/Trozovka/simple-photo-video-resizer-releases): make photos and videos smaller. Free, with a one-time Pro.
 
