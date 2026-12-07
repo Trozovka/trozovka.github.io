@@ -3,12 +3,12 @@
 // the payment and the amount to our licence server before any key is made
 // (the browser is never trusted). Prices here must match the licence server.
 const CFG = {
-  paypalClientId: '', // set when the PayPal business account is ready
+  paypalClientId: 'BAA2vqLjKkYWS-As20w1n4J_qvd5lCbVonIr1-h8AyQQGoKylTT00mpv5pFDHJvMq_wMRXTxB-8pMPhJiw', // set when the PayPal business account is ready
   currency: 'USD',
   items: {
-    loadbook: { value: '20.00', name: 'TrimStab Pro (one payment, free updates)' },
-    navbook: { value: '20.00', name: 'PassPlan Pro (one payment, free updates)' },
-    bundle: { value: '35.00', name: 'TrimStab Pro + PassPlan Pro (one payment, free updates)' },
+    loadbook: { value: '15.00', name: 'TrimStab Pro (one payment, free updates)' },
+    navbook: { value: '12.00', name: 'PassPlan Pro (one payment, free updates)' },
+    bundle: { value: '20.00', name: 'TrimStab Pro + PassPlan Pro (one payment, free updates)' },
   },
 };
 const thanks = new URL('thanks.html', document.currentScript.src).href;

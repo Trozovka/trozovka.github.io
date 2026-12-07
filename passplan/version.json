@@ -1,1 +1,1 @@
-{"latest": "1.6.0", "notes": "New Port to port page: passages the ship may use, speed slider, departure and ETA, fuel, map, route list. Map: world carries on east and west, route unbroken across 180.", "windows": "https://github.com/Trozovka/passplan-releases/releases/latest"}
+{"latest": "1.6.1", "notes": "Licence server moved to licence.captainmunar.com. Pro is now sold on captainmunar.com. No calculation was changed.", "windows": "https://github.com/Trozovka/passplan-releases/releases/latest"}
