@@ -1,4 +1,4 @@
-// Buying Pro, for TrimStab and PassPlan. Payment is by PayPal: a PayPal
+// Buying Pro, for TrimStab, PassPlan, Carmen PDF and Carmen Resizer. Payment is by PayPal: a PayPal
 // balance, or a debit or credit card without a PayPal account. PayPal confirms
 // the payment and the amount to our licence server before any key is made
 // (the browser is never trusted). Prices here must match the licence server.
@@ -9,6 +9,9 @@ const CFG = {
     loadbook: { value: '15.00', name: 'TrimStab Pro (one payment, free updates)' },
     navbook: { value: '12.00', name: 'PassPlan Pro (one payment, free updates)' },
     bundle: { value: '20.00', name: 'TrimStab Pro + PassPlan Pro (one payment, free updates)' },
+    carmenpdf: { value: '12.00', name: 'Carmen PDF Pro (one payment, free updates)' },
+    carmenresizer: { value: '8.00', name: 'Carmen Resizer Pro (one payment, free updates)' },
+    carmen: { value: '16.00', name: 'Carmen PDF Pro + Carmen Resizer Pro (one payment, free updates)' },
   },
 };
 const thanks = new URL('thanks.html', document.currentScript.src).href;
