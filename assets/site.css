@@ -212,3 +212,9 @@ h1.own .dot{color:var(--orange)}
 /* ---- note shown after the email address is tapped ---- */
 #mailnote{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:50;width:max-content;max-width:calc(100vw - 32px);padding:13px 18px;border-radius:12px;background:#0f2027;color:#fff;font-size:15px;line-height:1.45;box-shadow:0 10px 30px -8px rgba(0,0,0,.5);border-left:4px solid var(--teal-bright)}
 #mailnote[hidden]{display:none}
+
+/* PayPal draws its buttons and card form for a light page, so they sit on a light panel in both looks. */
+.paypal{background:#ffffff;color:#1a1a1a;color-scheme:light;border:1px solid #dfe7ea;border-radius:10px;padding:12px;margin-top:10px}
+.paypal iframe{color-scheme:light}
+.paytip{border:1px solid var(--line);background:var(--bg-soft);color:var(--text);border-radius:10px;padding:12px 16px;margin:14px 0 4px;font-size:15.5px}
+.paytip p{margin:0 0 6px}.paytip ol{margin:0;padding-left:22px}.paytip li{margin:4px 0}
