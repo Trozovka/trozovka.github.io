@@ -9,43 +9,75 @@
 <body>
 <header class="bar"><div class="in"><a class="brand" href="../software/">Captain Munar software</a></div></header>
 <main style="max-width:40rem">
-  <h1>Thank you</h1>
-  <p class="lead">Your licence key appears below once the payment company confirms the payment (usually a few seconds).</p>
-  <div class="card">
-    <form id="f">
-      <label>PayPal order number<br><input type="text" id="ref" required></label><br><br>
-      <label>Email used to pay<br><input type="email" id="email" required></label><br><br>
-      <button class="btn primary" type="submit">Show my key</button>
-    </form>
-    <p id="out" style="margin-top:1rem"></p>
+  <h1 id="h">Thank you</h1>
+  <div class="card" id="keycard" hidden>
+    <p id="wait">Waiting for PayPal to confirm the payment. This takes a few seconds.</p>
+    <div id="done" hidden>
+      <p id="keys"></p>
+      <p>PayPal order number: <span class="mono" id="order"></span> (this is not your licence key)</p>
+      <p><strong>What to do next:</strong> Open the program &gt; Settings &gt; Licence &gt; enter your licence key.</p>
+      <p>Keep your licence key safe. You need it again for a new computer. We also emailed it to you.</p>
+    </div>
   </div>
   <div class="card" style="margin-top:1rem">
-    <h3>Then</h3>
-    <p>Open the program (TrimStab, PassPlan, Carmen PDF or Carmen Resizer), Settings, Licence, and enter the key. Keep the key safe: it is your proof of purchase, and you need it again for a new computer.</p>
+    <h3>Lost your key?</h3>
+    <form id="f">
+      <label>Email you paid with<br><input type="email" id="email" required autocomplete="email"></label><br><br>
+      <button class="btn primary" type="submit" id="send">Email me my key</button>
+    </form>
+    <p id="out" style="margin-top:1rem"></p>
   </div>
 </main>
 <script>
 const server = 'https://licence.captainmunar.com';
-const q = new URLSearchParams(location.search);
 const $ = (id) => document.getElementById(id);
-$('ref').value = q.get('ref') || '';
+const ref = (new URLSearchParams(location.search).get('ref') || '').trim();
 let paid = '';
-try { paid = sessionStorage.getItem('payEmail') || ''; sessionStorage.removeItem('payEmail'); } catch (e) { /* type it in the box */ }
+try { paid = sessionStorage.getItem('payEmail') || ''; sessionStorage.removeItem('payEmail'); } catch (e) { /* the buyer types it below */ }
 $('email').value = paid;
+const post = (path, body) => fetch(server + path, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+const names = { loadbook: 'TrimStab Pro', navbook: 'PassPlan Pro', carmenpdf: 'Carmen PDF Pro', carmenresizer: 'Carmen Resizer Pro' };
+const late = 'PayPal is taking longer than usual. Your key will come by email. Nothing after 10 minutes? Press "Email me my key" below.';
+
+// Straight after paying: show the key once PayPal has confirmed (asks for about a minute).
 async function claim(tries) {
-  const r = await fetch(`${server}/api/claim`, { method: 'POST', headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ orderRef: $('ref').value.trim(), email: $('email').value.trim() }) });
-  const j = await r.json();
-  if (r.ok) {
-    const names = { loadbook: 'TrimStab Pro', navbook: 'PassPlan Pro', carmenpdf: 'Carmen PDF Pro', carmenresizer: 'Carmen Resizer Pro' };
-    $('out').innerHTML = Object.entries(j.keys).map(([p, k]) => (names[p] || 'Key') + ': <strong class="mono" style="font-size:1.25rem">' + String(k).replace(/[<>&]/g, '') + '</strong>').join('<br>');
+  let r, j;
+  try { r = await post('/api/claim', { orderRef: ref, email: paid }); j = await r.json(); } catch (e) { r = null; }
+  if (r && r.ok) {
+    const list = Object.entries(j.keys);
+    $('keys').textContent = '';
+    list.forEach(([p, k]) => {
+      const line = document.createElement('div'), key = document.createElement('strong');
+      line.textContent = (list.length > 1 ? (names[p] || p) + ' licence key: ' : 'Your licence key: ');
+      key.className = 'mono'; key.style.fontSize = '1.25rem'; key.textContent = k;
+      line.appendChild(key); $('keys').appendChild(line);
+    });
+    $('order').textContent = ref;
+    $('wait').hidden = true; $('done').hidden = false;
     return;
   }
-  if (r.status === 404 && tries > 0) { $('out').textContent = 'Waiting for the payment confirmation...'; setTimeout(() => claim(tries - 1), 4000); return; }
-  $('out').textContent = j.message || 'Not found.';
+  if ((!r || r.status === 404) && tries > 0) { setTimeout(() => claim(tries - 1), 4000); return; }
+  $('wait').textContent = late;
 }
-$('f').addEventListener('submit', (e) => { e.preventDefault(); claim(5); });
-if ($('ref').value && $('email').value) claim(8);
+if (ref) {
+  $('keycard').hidden = false;
+  if (paid) claim(15); else $('wait').textContent = 'Payment received. Your key is on its way by email. To get it again, use the box below.';
+} else {
+  $('h').textContent = 'Get your licence key again';
+}
+
+$('f').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  $('send').disabled = true; $('out').textContent = 'Sending...';
+  try {
+    const r = await post('/api/sendkey', { email: $('email').value.trim() });
+    const j = await r.json();
+    $('out').textContent = j.message || 'Could not send. Please write to hello@captainmunar.com.';
+  } catch (err) {
+    $('out').textContent = 'No connection. Try again, or write to hello@captainmunar.com.';
+  }
+  $('send').disabled = false;
+});
 </script>
 </body>
 </html>
