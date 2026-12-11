@@ -22,7 +22,7 @@
 ## Other Windows tools, not maritime
 - [Carmen PDF](https://captainmunar.com/carmen/): merge, split, compress, sign and edit PDF files, offline. Free, with a one-time Pro.
 - [Carmen Resizer](https://captainmunar.com/carmen/#resizer): make photos and videos smaller to a chosen size, split a video. Free, with a one-time Pro.
-- [Munar Notes](https://github.com/Trozovka/munar-notes): notes that stay on your desktop. Free, open source.
+- [Carmen Sticky Notes](https://github.com/Trozovka/carmen-sticky-notes): notes that stay on your desktop. Free, open source.
 
 ## Books
 - [Command in Narrow Waters](https://captainmunar.com/books/): by Capt. John Winsome Munar, Master Mariner Guides book 1. Pilotage, self-pilotage, rivers, anchorages, under-keel clearance and squat, shiphandling, and the law and commerce of pilot waters. Paperback ISBN 9798142539861 (444 pages) and Kindle.
