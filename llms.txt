@@ -16,6 +16,7 @@
 - [Carmen Resizer: Photo, Video & ID](https://captainmunar.com/carmen-resizer-2x2-id-photo/): make photos and videos smaller to a size in MB, crop a photo for an ID upload, split a video. Windows, offline. Free; Pro USD 8 once.
 - [Carmen PDF: Compress & Edit](https://captainmunar.com/carmen-pdf/): compress, merge, split, sign and edit PDF files offline. Windows. Free; Pro USD 12 once.
 - [Carmen Sticky Notes](https://captainmunar.com/carmen-sticky-notes/): sticky notes and a notes list with search for Windows. Free, open source.
+- Carmen PDF, Carmen Resizer and Carmen Sticky Notes also run on Linux (64-bit; tested on Linux Mint 22 and Ubuntu 24.04): a .tar.gz with install.sh on each program's page.
 
 ## Books (Master Mariner Guides, by Capt. John Winsome Munar)
 - [Command in Narrow Waters](https://captainmunar.com/books/command-in-narrow-waters/): pilotage, self-pilotage, rivers, anchorages, under-keel clearance and squat, shiphandling, and the law and commerce of pilot waters. Paperback ISBN 9798142539861 (446 pages) and Kindle.

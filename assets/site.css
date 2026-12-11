@@ -397,3 +397,15 @@ footer>.wrap>div{margin-bottom:6px}
 @media (max-width:760px){.squat.compact{grid-template-columns:1fr}}
 .hero .getit{margin:6px 0 18px}
 .hero .getit .store{margin-left:-12px}
+/* ---- Linux downloads of the Carmen programs ---- */
+.linuxline{margin:2px 0 12px;font-size:14.5px}
+.howlinux{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:6px 0 14px;background:var(--card)}
+.howlinux summary{font-weight:650}
+.howlinux ol{margin:10px 0 6px;padding-left:22px}
+.howlinux p{margin:6px 0 4px}
+.howlinux code,.linuxline code{background:var(--bg-soft);padding:1px 5px;border-radius:4px;font-size:.92em}
+/* ---- clearer download and Pro buttons, Free/Pro crosses ---- */
+.winbtn .tux{width:26px;height:30px;padding:2px 3px;background:#fff;border-radius:6px;flex:none;display:block}
+.prokey{margin:0 0 10px;font-size:15px;color:var(--text)}
+table.plans .no{color:#c62828;font-weight:800}
+:root[data-theme="dark"] table.plans .no{color:#ff8a80}

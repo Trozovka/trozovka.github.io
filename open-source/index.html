@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#eaf4f3">
 <script>try{var t=localStorage.getItem('cm-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
-<link rel="stylesheet" href="../assets/site.css?v=4">
+<link rel="stylesheet" href="../assets/site.css?v=6">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -39,7 +39,7 @@
 <p>Passes you can avoid: Bab el Mandeb, Bering, Corinth, Dover, Gibraltar, Kiel, Magellan, Malacca, Panama, Suez, and the two Arctic passages (avoided unless you ask for them).</p>
 <h3 id="for-developers">For developers</h3>
 <ul><li>Network: the Eurostat SeaRoute "MARNET plus" lanes at 20 km resolution, compiled in as a 580 KB file. The lane data keeps its own licence (EUPL-1.2).</li><li>Search: Dijkstra with a binary heap. About 10 ms and 6 MB for Singapore to Rotterdam on a laptop.</li><li>Distances are great circle on the mean sphere. Waypoints thinned by Douglas-Peucker on cross-track distance.</li><li>Errors are values, nothing panics on user input. No unsafe code, no network access.</li><li>Tested against the distance figures above.</li><li>Limits: lanes are two-way (no traffic separation), no depths or canal size limits, network base from 2000 with later European additions.</li></ul>
-<div class="btns"><a class="btn primary" href="https://github.com/Trozovka/seafarer-route">On GitHub</a></div>
+<div class="btns"><a class="btn primary" href="https://github.com/Trozovka/seafarer-route">seafarer-route source code on GitHub</a></div>
 <h2 id="seafarer-ais-ais-decoder-that-follows-one-ship">seafarer-ais: AIS decoder that follows one ship</h2>
 <h3 id="for-seafarers">For seafarers</h3>
 <p>The AIS on the bridge puts out lines of text. This library reads them and tells you what they say: which ship, where she is, her speed and course, and from the voyage data her name, size, draft, destination and the ETA her officer typed in.</p>
@@ -48,7 +48,7 @@
 <p>It is a building block for other programs. It has no chart and no window.</p>
 <h3 id="for-developers">For developers</h3>
 <ul><li>Decodes message types 1, 2, 3 and 18 (positions), 5, 19 and 24 (static and voyage data). Others return type and MMSI only.</li><li>Checks the checksum, joins multi-part messages, skips tag blocks, accepts !AIVDO as well as !AIVDM.</li><li>The MMSI filter runs before decoding, so unwanted ships cost almost nothing.</li><li>"Not available" values from ITU-R M.1371 come out as None, never as numbers.</li><li>No dependencies, no unsafe code, no network, no clock. 11 tests on real sentences, checked against an independent decoder.</li></ul>
-<div class="btns"><a class="btn primary" href="https://github.com/Trozovka/seafarer-ais">On GitHub</a></div>
+<div class="btns"><a class="btn primary" href="https://github.com/Trozovka/seafarer-ais">seafarer-ais source code on GitHub</a></div>
 <p class="note">seafarer-route gives planning distances only, not for navigation. seafarer-ais is not a collision-avoidance tool; the AIS display and the radar on the bridge remain the tools for that.</p></div></div></section>
 </main>
 <footer><div class="wrap">
