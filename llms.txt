@@ -1,39 +1,33 @@
 # John Winsome Munar, Master Mariner
 
-> Filipino Master Mariner who writes software and books for seafarers. The software works offline,
-> for ships with slow or no internet. Website: https://captainmunar.com
+> Filipino Master Mariner, author and software developer. He writes software and books for seafarers,
+> and Windows tools for office work. The software works offline. Website: https://captainmunar.com
 
-## Windows programs for the ship
-- [TrimStab](https://captainmunar.com/trimstab/): trim and stability software for Masters and Chief Officers. Draft survey, trimming, arrival drafts and GM for bulk carriers, with the working shown. Free version; Pro is one payment.
-- [PassPlan](https://captainmunar.com/passplan/): navigation calculators for deck officers. Passage plan from the ECDIS route, port to port distance for about 3,800 ports, UKC and squat, tides, wheel-over, compass error, celestial. Most tools free; Pro is one payment.
-- [Draw a route between two ports](https://captainmunar.com/route/): PassPlan's route engine in the browser.
+## Ship Tools, for sea
+- [TrimStab: Ship Trim & Stability Calculator](https://captainmunar.com/trim-and-stability-calculator/): trim and stability software for Masters and Chief Officers. Draft survey, trimming, arrival drafts and GM for bulk carriers, steps shown. Windows. Free version; Pro USD 15 once.
+- [PassPlan: Passage Planning & Nav Calculations](https://captainmunar.com/passage-planning-software/): navigation calculators for deck officers. Passage plan from the ECDIS route, port to port distance for about 3,800 ports, UKC and squat, tides, wheel-over, compass error, celestial. Windows. Most tools free; Pro USD 12 once.
+- [PocketVDR](https://captainmunar.com/android/#pocketvdr): your own VDR-style voyage record on an Android phone. Save it for OpenCPN or Google Earth.
+- [WX for Seafarers](https://captainmunar.com/android/#wx): weather chart for the voyage, made for slow internet at sea. Android.
+- [GPS Server for OpenCPN](https://captainmunar.com/android/#gps): the phone becomes the GPS for OpenCPN on a laptop, over Wi-Fi. Android.
+- [Draw a route between two ports](https://captainmunar.com/#draw-a-route): PassPlan's route engine in the browser: distance along the sea lanes, steaming time at your speed, ETA in UTC and in zone time, zone changes and the date line.
+- [Open source](https://captainmunar.com/open-source/): seafarer-route (https://github.com/Trozovka/seafarer-route) and seafarer-ais (https://github.com/Trozovka/seafarer-ais), Rust.
 
-## Android apps for seafarers
-- [PocketVDR](https://github.com/Trozovka/pocketvdr): your own record of the voyage (position, speed, heading, time), with no internet.
-- [WX for Seafarers](https://github.com/Trozovka/wx-lite-for-cfarers): weather chart for the voyage (wind, pressure, tropical cyclones), made for slow internet at sea. Free shows 1 day, WX Pro 10 days.
-- [GPS Server for OpenCPN](https://github.com/Trozovka/gps-server-for-opencpn): the phone becomes the GPS for OpenCPN on a laptop, over Wi-Fi.
-- All three: https://captainmunar.com/android/
+## Carmen Tools, for land and office
+- [Carmen Resizer: Photo, Video & ID](https://captainmunar.com/carmen-resizer-2x2-id-photo/): make photos and videos smaller to a size in MB, crop a photo for an ID upload, split a video. Windows, offline. Free; Pro USD 8 once.
+- [Carmen PDF: Compress & Edit](https://captainmunar.com/carmen-pdf/): compress, merge, split, sign and edit PDF files offline. Windows. Free; Pro USD 12 once.
+- [Carmen Sticky Notes](https://captainmunar.com/carmen-sticky-notes/): sticky notes and a notes list with search for Windows. Free, open source.
 
-## Open source
-- [seafarer-route](https://github.com/Trozovka/seafarer-route): sea route and distance between ports, in Rust.
-- [seafarer-ais](https://github.com/Trozovka/seafarer-ais): AIS decoder, in Rust.
-- More: https://captainmunar.com/open-source/
-
-## Other Windows tools, not maritime
-- [Carmen PDF](https://captainmunar.com/carmen/): merge, split, compress, sign and edit PDF files, offline. Free, with a one-time Pro.
-- [Carmen Resizer](https://captainmunar.com/carmen/#resizer): make photos and videos smaller to a chosen size, split a video. Free, with a one-time Pro.
-- [Carmen Sticky Notes](https://github.com/Trozovka/carmen-sticky-notes): notes that stay on your desktop. Free, open source.
-
-## Books
-- [Command in Narrow Waters](https://captainmunar.com/books/): by Capt. John Winsome Munar, Master Mariner Guides book 1. Pilotage, self-pilotage, rivers, anchorages, under-keel clearance and squat, shiphandling, and the law and commerce of pilot waters. Paperback ISBN 9798142539861 (444 pages) and Kindle.
+## Books (Master Mariner Guides, by Capt. John Winsome Munar)
+- [Command in Narrow Waters](https://captainmunar.com/books/command-in-narrow-waters/): pilotage, self-pilotage, rivers, anchorages, under-keel clearance and squat, shiphandling, and the law and commerce of pilot waters. Paperback ISBN 9798142539861 (446 pages) and Kindle.
+- [Signed by the Master](https://captainmunar.com/books/signed-by-the-master/): the charter party, notice of readiness, statement of facts, bills of lading, letters of indemnity, protests and the log, read the way a lawyer would. Paperback ISBN 9798148292975 (453 pages) and Kindle.
 
 ## Writings
-- [Squat and Under-Keel Clearance: the Master's Quick Checks](https://captainmunar.com/squat-and-ukc.html): UKC budget, Barrass squat formulas, a worked bar crossing. Adapted from Command in Narrow Waters.
-- [Weather by Email at Sea](https://captainmunar.com/weather-by-email-at-sea.html): GRIB files and weather fax charts by email on a ship with no internet browsing.
-- [The Master's General Account in One Workbook](https://captainmunar.com/masters-general-account.html): crew wages, allotments, cash advances and bonded store in one Excel file that checks itself.
-- [Android from WSL2](https://captainmunar.com/android-from-wsl2.html): adb, USB passthrough and wireless debugging from Ubuntu on Windows.
+- [Squat and Under-Keel Clearance: the Master's Quick Checks](https://captainmunar.com/squat-and-ukc.html)
+- [Weather by Email at Sea](https://captainmunar.com/weather-by-email-at-sea.html)
+- [The Master's General Account in One Workbook](https://captainmunar.com/masters-general-account.html)
+- [Android from WSL2](https://captainmunar.com/android-from-wsl2.html)
 
 ## Links
-- About: https://captainmunar.com/about/
+- About: https://captainmunar.com/about/ (In 2012 he ranked #1 in the Philippine Master Mariner licensure examination.)
 - Contact: https://captainmunar.com/contact/ (hello@captainmunar.com)
 - GitHub: https://github.com/Trozovka

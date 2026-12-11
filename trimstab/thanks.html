@@ -23,7 +23,7 @@
     <h3>Lost your key?</h3>
     <form id="f">
       <label>Email you paid with<br><input type="email" id="email" required autocomplete="email"></label><br><br>
-      <button class="btn primary" type="submit" id="send">Email me my key</button>
+      <button class="btn primary" type="submit" id="send">Send email in case you lost your keys</button>
     </form>
     <p id="out" style="margin-top:1rem"></p>
   </div>
@@ -37,7 +37,7 @@ try { paid = sessionStorage.getItem('payEmail') || ''; sessionStorage.removeItem
 $('email').value = paid;
 const post = (path, body) => fetch(server + path, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
 const names = { loadbook: 'TrimStab Pro', navbook: 'PassPlan Pro', carmenpdf: 'Carmen PDF Pro', carmenresizer: 'Carmen Resizer Pro' };
-const late = 'PayPal is taking longer than usual. Your key will come by email. Nothing after 10 minutes? Press "Email me my key" below.';
+const late = 'PayPal is taking longer than usual. Your key will come by email. Nothing after 10 minutes? Press "Send email in case you lost your keys" below.';
 
 // Straight after paying: show the key once PayPal has confirmed (asks for about a minute).
 async function claim(tries) {

@@ -1,24 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://captainmunar.com/</loc></url>
+  <url><loc>https://captainmunar.com/ship-tools/</loc></url>
+  <url><loc>https://captainmunar.com/carmen/</loc></url>
   <url><loc>https://captainmunar.com/software/</loc></url>
-  <url><loc>https://captainmunar.com/trimstab/</loc></url>
-  <url><loc>https://captainmunar.com/trimstab/guide.html</loc></url>
-  <url><loc>https://captainmunar.com/passplan/</loc></url>
-  <url><loc>https://captainmunar.com/passplan/guide.html</loc></url>
-  <url><loc>https://captainmunar.com/route/</loc></url>
-  <url><loc>https://captainmunar.com/android/</loc></url>
+  <url><loc>https://captainmunar.com/trim-and-stability-calculator/</loc></url>
+  <url><loc>https://captainmunar.com/passage-planning-software/</loc></url>
+  <url><loc>https://captainmunar.com/carmen-pdf/</loc></url>
+  <url><loc>https://captainmunar.com/carmen-resizer-2x2-id-photo/</loc></url>
+  <url><loc>https://captainmunar.com/carmen-sticky-notes/</loc></url>
   <url><loc>https://captainmunar.com/open-source/</loc></url>
-  <url><loc>https://captainmunar.com/books/</loc></url>
-  <url><loc>https://captainmunar.com/writings/</loc></url>
-  <url><loc>https://captainmunar.com/about/</loc></url>
   <url><loc>https://captainmunar.com/contact/</loc></url>
-  <url><loc>https://captainmunar.com/support/</loc></url>
   <url><loc>https://captainmunar.com/terms/</loc></url>
   <url><loc>https://captainmunar.com/privacy/</loc></url>
+  <url><loc>https://captainmunar.com/books/</loc></url>
+  <url><loc>https://captainmunar.com/books/command-in-narrow-waters/</loc></url>
+  <url><loc>https://captainmunar.com/books/signed-by-the-master/</loc></url>
   <url><loc>https://captainmunar.com/squat-and-ukc.html</loc></url>
   <url><loc>https://captainmunar.com/weather-by-email-at-sea.html</loc></url>
   <url><loc>https://captainmunar.com/masters-general-account.html</loc></url>
   <url><loc>https://captainmunar.com/android-from-wsl2.html</loc></url>
-  <url><loc>https://captainmunar.com/carmen/</loc></url>
+  <url><loc>https://captainmunar.com/writings/</loc></url>
+  <url><loc>https://captainmunar.com/about/</loc></url>
+  <url><loc>https://captainmunar.com/android/pocketvdr/</loc></url>
+  <url><loc>https://captainmunar.com/android/wx-for-seafarers/</loc></url>
+  <url><loc>https://captainmunar.com/android/gps-server-for-opencpn/</loc></url>
+  <url><loc>https://captainmunar.com/android/</loc></url>
+  <url><loc>https://captainmunar.com/support/</loc></url>
+  <url><loc>https://captainmunar.com/trimstab/guide.html</loc></url>
+  <url><loc>https://captainmunar.com/passplan/guide.html</loc></url>
 </urlset>
