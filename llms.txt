@@ -1,6 +1,6 @@
 # John Winsome Munar, Master Mariner
 
-> Filipino Master Mariner, author and software developer. He writes software and books for seafarers,
+> Master Mariner, author and software developer. He writes software and books for seafarers,
 > and Windows tools for office work. The software works offline. Website: https://captainmunar.com
 
 ## Ship Tools, for sea
