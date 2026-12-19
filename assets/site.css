@@ -422,3 +422,8 @@ table.plans .no{color:#c62828;font-weight:800}
 .trainrow{padding:14px 0 0}
 .trainrow .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .trainline{font-size:15px;color:inherit}
+.appshots{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 12px;margin:4px 0 18px;scroll-snap-type:x mandatory}
+.appshots img{flex:0 0 auto;height:auto;border-radius:12px;box-shadow:var(--shadow);scroll-snap-align:start}
+.appshots.phone img{width:180px}
+.appshots.tablet img{width:230px}
+@media (max-width:600px){.appshots.phone img{width:150px}.appshots.tablet img{width:190px}}
