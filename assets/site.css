@@ -427,3 +427,4 @@ table.plans .no{color:#c62828;font-weight:800}
 .appshots.phone img{width:180px}
 .appshots.tablet img{width:230px}
 @media (max-width:600px){.appshots.phone img{width:150px}.appshots.tablet img{width:190px}}
+.getnote{flex-basis:100%;font-size:14px;color:var(--muted)}
