@@ -86,11 +86,6 @@ h1.own .dot{color:var(--accent)}
 .stores .btn{margin:12px}
 .store:hover{text-decoration:none}
 .store img{height:72px;width:auto;display:block}
-.winbtn{display:inline-flex;align-items:center;gap:10px;height:48px;margin:12px;padding:0 18px 0 13px;background:#000;color:#fff;border:1px solid #a6a6a6;border-radius:8px;line-height:1}
-.winbtn .wtxt{display:flex;flex-direction:column;gap:2px}
-.winbtn small{font-size:11.5px;font-weight:500;letter-spacing:.01em}
-.winbtn b{font-size:21px;font-weight:650;letter-spacing:-.01em}
-.store:hover .winbtn{background:#111}
 .direct{font-size:15px;color:var(--muted);margin:4px 0 16px}
 
 /* sections and cards */
@@ -325,8 +320,6 @@ footer>.wrap>div{margin-bottom:6px}
   .haside{display:none}
   .stores{margin:4px -10px 0}
   .store img{height:64px}
-  .winbtn{height:43px;margin:10.5px}
-  .winbtn b{font-size:19px}
   .consent{left:10px;right:10px;bottom:10px}
 }
 @media (prefers-reduced-motion:reduce){.card.link,.si{transition:none}}
@@ -405,7 +398,6 @@ footer>.wrap>div{margin-bottom:6px}
 .howlinux p{margin:6px 0 4px}
 .howlinux code,.linuxline code{background:var(--bg-soft);padding:1px 5px;border-radius:4px;font-size:.92em}
 /* ---- clearer download and Pro buttons, Free/Pro crosses ---- */
-.winbtn .tux{width:26px;height:30px;padding:2px 3px;background:#fff;border-radius:6px;flex:none;display:block}
 .prokey{margin:0 0 10px;font-size:15px;color:var(--text)}
 table.plans .no{color:#c62828;font-weight:800}
 :root[data-theme="dark"] table.plans .no{color:#ff8a80}
@@ -428,3 +420,7 @@ table.plans .no{color:#c62828;font-weight:800}
 .appshots.tablet img{width:230px}
 @media (max-width:600px){.appshots.phone img{width:150px}.appshots.tablet img{width:190px}}
 .getnote{flex-basis:100%;font-size:14px;color:var(--muted)}
+.ghfoot{display:inline-flex;align-items:center;gap:7px}
+.ghfoot .ghmark{color:#000;flex:0 0 auto}
+:root[data-theme="dark"] .ghfoot .ghmark{color:#fff}
+@media (min-width:861px) and (max-width:1060px){.nav{gap:2px}.nav a{padding:8px 8px;font-size:14.5px}}

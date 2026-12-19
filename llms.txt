@@ -18,6 +18,9 @@
 - [Carmen Sticky Notes](https://captainmunar.com/carmen-sticky-notes/): sticky notes and a notes list with search for Windows. Free, open source.
 - Carmen PDF, Carmen Resizer and Carmen Sticky Notes also run on Linux (64-bit; tested on Linux Mint 22 and Ubuntu 24.04): a .tar.gz with install.sh on each program's page.
 
+## Seafarer Templates, for your papers
+- [Seafarer CV](https://captainmunar.com/seafarer-templates/seafarer-cv/): CV maker for seafarers: sea service sorted by date and added up for each rank, certificates near expiry in colour, print or PDF. Windows and Android. Coming soon.
+
 ## Books (Master Mariner Guides, by Capt. John Winsome Munar)
 - [Command in Narrow Waters](https://captainmunar.com/books/command-in-narrow-waters/): pilotage, self-pilotage, rivers, anchorages, under-keel clearance and squat, shiphandling, and the law and commerce of pilot waters. Paperback ISBN 9798142539861 (446 pages) and Kindle.
 - [Signed by the Master](https://captainmunar.com/books/signed-by-the-master/): the charter party, notice of readiness, statement of facts, bills of lading, letters of indemnity, protests and the log, read the way a lawyer would. Paperback ISBN 9798148292975 (453 pages) and Kindle.
