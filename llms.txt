@@ -16,10 +16,11 @@
 - [Carmen Resizer: Photo, Video & ID](https://captainmunar.com/carmen-resizer-2x2-id-photo/): make photos and videos smaller to a size in MB, crop a photo for an ID upload, split a video. Windows, offline. Free; Pro USD 8 once.
 - [Carmen PDF: Compress & Edit](https://captainmunar.com/carmen-pdf/): compress, merge, split, sign and edit PDF files offline. Windows. Free; Pro USD 12 once.
 - [Carmen Sticky Notes](https://captainmunar.com/carmen-sticky-notes/): sticky notes and a notes list with search for Windows. Free, open source.
+- [Carmen Sign: Transparent eSignature](https://captainmunar.com/carmen-sign/): a white sheet for signatures, one person or a whole crew, saved as Word; Pro adds the picture with a clear background, Excel and PDF. Windows, offline. Free; Pro USD 5 once.
 - Carmen PDF, Carmen Resizer and Carmen Sticky Notes also run on Linux (64-bit; tested on Linux Mint 22 and Ubuntu 24.04): a .tar.gz with install.sh on each program's page.
 
 ## Seafarer Papers, for your CV and documents
-- [Seafarer CV](https://captainmunar.com/seafarer-papers/seafarer-cv/): CV maker for seafarers: sea service sorted by date and added up for each rank, certificates near expiry in colour, print or PDF. Windows and Android. Coming soon.
+- [Seafarer CV](https://captainmunar.com/seafarer-papers/seafarer-cv/): CV maker for seafarers: sea service sorted by date, certificates near expiry in colour, print or PDF. Windows, offline. Free; Pro USD 5 once.
 
 ## Books (Master Mariner Guides, by Capt. John Winsome Munar)
 - [Command in Narrow Waters](https://captainmunar.com/books/command-in-narrow-waters/): pilotage, self-pilotage, rivers, anchorages, under-keel clearance and squat, shiphandling, and the law and commerce of pilot waters. Paperback ISBN 9798142539861 (446 pages) and Kindle.
