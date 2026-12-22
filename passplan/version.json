@@ -1,10 +1,11 @@
 {
- "latest": "1.11.0",
- "notes": "Install over the old version; your plans and Pro are kept.",
+ "latest": "1.11.1",
+ "notes": "A correction. Please install it if you use the great circle tool or the ECA route check. Install over the old version; your plans and Pro are kept.",
  "changes": [
-  "Printed records for squat and UKC, tides, ETA, great circle, noon report, CPA, true wind, dew point, fuel, slip, wheel-over, anchoring, Sun and Moon times",
-  "A4 sheets for the passage plan, the ECA route check, port to port and port notes",
-  "New program icon"
+  "Great circle, rhumb line and composite track now on one earth model, WGS-84, as an ECDIS: the saving shown before was too large",
+  "Times longer than 48 hours now show their minutes; before they were cut to the whole hour",
+  "ECA route check: times rounded to the safe side; 'Start the changeover no later than'",
+  "Printed deviation card marked as a working card"
  ],
  "windows": "https://github.com/Trozovka/passplan/releases/latest"
 }
