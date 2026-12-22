@@ -1,14 +1,10 @@
 {
- "latest": "1.10.0",
+ "latest": "1.11.0",
  "notes": "Install over the old version; your plans and Pro are kept.",
  "changes": [
-  "ECA, PSSA and special areas (Pro): fuel rules on the map, along your route and in port, with the fuel changeover",
-  "Check for area updates: newer area data when you have internet",
-  "Deviation card printed every 15 degrees on one A4 page, with the compass course to steer",
-  "Save as PDF or Print: compass error, sights and fix, noon latitude, Polaris",
-  "Compass error: warning on a gyro error over 3 degrees or a deviation over 10 degrees",
-  "Zone time: E and W buttons. ETA: arrival and departure in local time (LT)",
-  "Tool icons and boxes easier to read by day and at night"
+  "Printed records for squat and UKC, tides, ETA, great circle, noon report, CPA, true wind, dew point, fuel, slip, wheel-over, anchoring, Sun and Moon times",
+  "A4 sheets for the passage plan, the ECA route check, port to port and port notes",
+  "New program icon"
  ],
  "windows": "https://github.com/Trozovka/passplan/releases/latest"
 }
