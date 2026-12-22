@@ -1,1 +1,14 @@
-{"latest": "1.9.1", "notes": "New: a notice when a newer version is out (switch in Settings); move Pro to a new computer with a 6-digit code sent by email when the old one is lost; Pro pauses if the computer clock is set back. Install over the old version; your plans and Pro are kept.", "windows": "https://github.com/Trozovka/passplan/releases/latest"}
+{
+ "latest": "1.10.0",
+ "notes": "Install over the old version; your plans and Pro are kept.",
+ "changes": [
+  "ECA, PSSA and special areas (Pro): fuel rules on the map, along your route and in port, with the fuel changeover",
+  "Check for area updates: newer area data when you have internet",
+  "Deviation card printed every 15 degrees on one A4 page, with the compass course to steer",
+  "Save as PDF or Print: compass error, sights and fix, noon latitude, Polaris",
+  "Compass error: warning on a gyro error over 3 degrees or a deviation over 10 degrees",
+  "Zone time: E and W buttons. ETA: arrival and departure in local time (LT)",
+  "Tool icons and boxes easier to read by day and at night"
+ ],
+ "windows": "https://github.com/Trozovka/passplan/releases/latest"
+}

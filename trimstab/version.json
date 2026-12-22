@@ -1,1 +1,15 @@
-{"latest": "1.4.0", "notes": "One computer per key: move it to a new computer yourself, up to 3 times a year. Pro works 12 months offline, with a reminder 60 days before. Printouts show the licence number, no name. Install over the old version; Pro is kept. No calculation was changed.", "windows": "https://github.com/Trozovka/trimstab/releases/latest"}
+{
+ "latest": "1.5.0",
+ "notes": "New look and new program icon. Install over the old version; your ships and Pro are kept.",
+ "changes": [
+  "Grain stability (Pro): the calculation guide for NCB Form 7 and AMSA 226, with the 2026 Grain Code condition",
+  "Draft survey: intermediate surveys, list correction line, second aft mark, keel plate thickness",
+  "Each survey printed on its own, with every reading and two signature lines",
+  "Final trimming from a required draft at the midship marks; a third hold with tonnage already fixed",
+  "New tools: list, dock water allowance, air draft, ballast, constant history, cargo intake (Pro)",
+  "Ship in Excel: save the ship, add a ship from Excel, blank ship form",
+  "Backup everything (Pro) and Restore",
+  "Move Pro to a new computer with a code sent by email when the old one is lost"
+ ],
+ "windows": "https://github.com/Trozovka/trimstab/releases/latest"
+}
