@@ -1,15 +1,13 @@
 {
- "latest": "1.5.0",
- "notes": "New look and new program icon. Install over the old version; your ships and Pro are kept.",
+ "latest": "1.5.1",
+ "notes": "Install over the old version; your ships and Pro are kept.",
  "changes": [
-  "Grain stability (Pro): the calculation guide for NCB Form 7 and AMSA 226, with the 2026 Grain Code condition",
-  "Draft survey: intermediate surveys, list correction line, second aft mark, keel plate thickness",
-  "Each survey printed on its own, with every reading and two signature lines",
-  "Final trimming from a required draft at the midship marks; a third hold with tonnage already fixed",
-  "New tools: list, dock water allowance, air draft, ballast, constant history, cargo intake (Pro)",
-  "Ship in Excel: save the ship, add a ship from Excel, blank ship form",
-  "Backup everything (Pro) and Restore",
-  "Move Pro to a new computer with a code sent by email when the old one is lost"
+  "Save as PDF and Print on Trimming, Arrival drafts, Stability, Cargo intake, Ballast, Constant history, List, Air draft, Dock water allowance and Hydrostatics",
+  "Stability: a line when the draft is deeper than the summer draft",
+  "Draft survey: a line when the hog or sag looks too large",
+  "Main details: optional lightship KG, breadth, summer draft and FWA",
+  "Backup everything makes one TrimStab backup file; older backups still restore",
+  "New program icon"
  ],
  "windows": "https://github.com/Trozovka/trimstab/releases/latest"
 }
