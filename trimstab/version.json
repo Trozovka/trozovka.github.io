@@ -1,13 +1,13 @@
 {
- "latest": "1.5.1",
- "notes": "Install over the old version; your ships and Pro are kept.",
+ "latest": "1.6.0",
+ "notes": "Install over the old version; your ships and Pro are kept. Free and Pro are sorted anew: see the list.",
  "changes": [
-  "Save as PDF and Print on Trimming, Arrival drafts, Stability, Cargo intake, Ballast, Constant history, List, Air draft, Dock water allowance and Hydrostatics",
-  "Stability: a line when the draft is deeper than the summer draft",
-  "Draft survey: a line when the hog or sag looks too large",
-  "Main details: optional lightship KG, breadth, summer draft and FWA",
-  "Backup everything makes one TrimStab backup file; older backups still restore",
-  "New program icon"
+  "Bunker ROB (Pro): fuel and fresh water on board after every port and passage, with the LSMGO needed inside an ECA",
+  "Grain figures printed into your own NCB or AMSA form file (Pro)",
+  "Ship data: the keel plate thickness box opens empty",
+  "Now part of Pro: Stability (GM), Ballast, Ship's constant history, intermediate surveys, saved survey records, Compare with surveyor, every Print and Save as PDF, Add a ship from Excel",
+  "Free stays: the draft survey on the screen (initial and final, the cargo figure, the full working), List, Dock water allowance, Air draft, Hydrostatics, Unit converter, one ship of your own",
+  "Nothing is lost: what you typed or saved opens again with Pro. With Pro nothing changes"
  ],
  "windows": "https://github.com/Trozovka/trimstab/releases/latest"
 }
