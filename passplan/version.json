@@ -1,11 +1,12 @@
 {
- "latest": "1.11.1",
- "notes": "A correction. Please install it if you use the great circle tool or the ECA route check. Install over the old version; your plans and Pro are kept.",
+ "latest": "1.12.0",
+ "notes": "Maps corrected: islands are now drawn. Install over the old version; your plans and Pro are kept.",
  "changes": [
-  "Great circle, rhumb line and composite track now on one earth model, WGS-84, as an ECDIS: the saving shown before was too large",
-  "Times longer than 48 hours now show their minutes; before they were cut to the whole hour",
-  "ECA route check: times rounded to the safe side; 'Start the changeover no later than'",
-  "Printed deviation card marked as a working card"
+  "Maps: islands are now drawn (Jamaica, Cuba, Hispaniola, Puerto Rico, Sicily, Crete, Gotland, Great Britain, Japan and the others); the shade of an ECA or special area lies on the sea only",
+  "Printing the deviation card is now part of Pro; the card on screen stays free",
+  "ECA route check: the changeover card and the list of entries and exits show the same minute",
+  "Sight reduction plot: the names of the bodies and Fix no longer lie over each other",
+  "UKC sheet help: S2 in the Barrass formula is named the velocity-return factor"
  ],
  "windows": "https://github.com/Trozovka/passplan/releases/latest"
 }
