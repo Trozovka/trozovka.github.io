@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll) leaves out folders whose name starts with a dot.
+# This line only lets /.well-known/ (security.txt) through; nothing else changes.
+include:
+  - .well-known

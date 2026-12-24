@@ -1,0 +1,4 @@
+Contact: mailto:hello@captainmunar.com
+Expires: 2027-12-25T00:00:00Z
+Preferred-Languages: en
+Canonical: https://captainmunar.com/.well-known/security.txt
