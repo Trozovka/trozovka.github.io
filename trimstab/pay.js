@@ -6,9 +6,9 @@ const CFG = {
   paypalClientId: 'BAA2vqLjKkYWS-As20w1n4J_qvd5lCbVonIr1-h8AyQQGoKylTT00mpv5pFDHJvMq_wMRXTxB-8pMPhJiw', // set when the PayPal business account is ready
   currency: 'USD',
   items: {
-    loadbook: { value: '15.00', name: 'TrimStab Pro (one payment, free updates)' },
-    navbook: { value: '12.00', name: 'PassPlan Pro (one payment, free updates)' },
-    bundle: { value: '20.00', name: 'TrimStab Pro + PassPlan Pro (one payment, free updates)' },
+    loadbook: { value: '29.00', name: 'TrimStab Pro (one payment, free updates)' },
+    navbook: { value: '24.00', name: 'PassPlan Pro (one payment, free updates)' },
+    bundle: { value: '39.00', name: 'TrimStab Pro + PassPlan Pro (one payment, free updates)' },
     carmenpdf: { value: '12.00', name: 'Carmen PDF Pro (one payment, free updates)' },
     carmenresizer: { value: '8.00', name: 'Carmen Resizer Pro (one payment, free updates)' },
     carmen: { value: '16.00', name: 'Carmen PDF Pro + Carmen Resizer Pro (one payment, free updates)' },

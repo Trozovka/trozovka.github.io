@@ -4,8 +4,8 @@
 > and Windows tools for office work. The software works offline. Website: https://captainmunar.com
 
 ## Ship Tools, for sea
-- [TrimStab: Ship Trim & Stability Calculator](https://captainmunar.com/trim-and-stability-calculator/): trim and stability software for Masters and Chief Officers. Draft survey, trimming, arrival drafts and GM for bulk carriers, steps shown. Windows. Free version; Pro USD 15 once.
-- [PassPlan: Passage Planning & Nav Calculations](https://captainmunar.com/passage-planning-software/): navigation calculators for deck officers. Passage plan from the ECDIS route, port to port distance for about 3,800 ports, UKC and squat, tides, wheel-over, compass error, celestial. Windows. Most tools free; Pro USD 12 once.
+- [TrimStab: Ship Trim & Stability Calculator](https://captainmunar.com/trim-and-stability-calculator/): trim and stability software for Masters and Chief Officers. Draft survey, trimming, arrival drafts and GM for bulk carriers, steps shown. Windows. Free version; Pro USD 29 once.
+- [PassPlan: Passage Planning & Nav Calculations](https://captainmunar.com/passage-planning-software/): navigation calculators for deck officers. Passage plan from the ECDIS route, port to port distance for about 3,800 ports, UKC and squat, tides, wheel-over, compass error, celestial. Windows. Most tools free; Pro USD 24 once.
 - [PocketVDR](https://captainmunar.com/android/#pocketvdr): your own VDR-style voyage record on an Android phone. Save it for OpenCPN or Google Earth.
 - [WX for Seafarers](https://captainmunar.com/android/#wx): weather chart for the voyage, made for slow internet at sea. Android.
 - [GPS Server for OpenCPN](https://captainmunar.com/android/#gps): the phone becomes the GPS for OpenCPN on a laptop, over Wi-Fi. Android.

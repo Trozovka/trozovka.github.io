@@ -1,13 +1,14 @@
 {
- "latest": "1.6.0",
- "notes": "Install over the old version; your ships and Pro are kept. Free and Pro are sorted anew: see the list.",
+ "latest": "1.6.1",
+ "notes": "Faults mended, the trim after a large weight first. Install over the old version; your ships and Pro are kept.",
  "changes": [
-  "Bunker ROB (Pro): fuel and fresh water on board after every port and passage, with the LSMGO needed inside an ECA",
-  "Grain figures printed into your own NCB or AMSA form file (Pro)",
-  "Ship data: the keel plate thickness box opens empty",
-  "Now part of Pro: Stability (GM), Ballast, Ship's constant history, intermediate surveys, saved survey records, Compare with surveyor, every Print and Save as PDF, Add a ship from Excel",
-  "Free stays: the draft survey on the screen (initial and final, the cargo figure, the full working), List, Dock water allowance, Air draft, Hydrostatics, Unit converter, one ship of your own",
-  "Nothing is lost: what you typed or saved opens again with Pro. With Pro nothing changes"
+  "Trim after loading or discharging a large weight: the whole condition is now worked with the hydrostatics of the final draft; for a whole cargo the trim could be out by 0.9 m before",
+  "A final draft outside the hydrostatic table is refused; a change of water is worked together with the weights",
+  "Cargo intake: no cargo figure until every box has a figure; a final draft over the limiting draft is named",
+  "Grain in feet and long tons: light ship, VCG and beam follow the units",
+  "Grain: meets the criteria only when every criterion of the route is worked and passed; factor 1.12 for a partly filled hold under NCB and the Grain Code",
+  "Bunker ROB: the changeover gas oil comes off the LSMGO on board",
+  "Draft survey: Save record on the Final saves the Initial too; the full report can print the surveyor's figure"
  ],
  "windows": "https://github.com/Trozovka/trimstab/releases/latest"
 }

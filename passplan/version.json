@@ -1,12 +1,14 @@
 {
- "latest": "1.12.0",
- "notes": "Maps corrected: islands are now drawn. Install over the old version; your plans and Pro are kept.",
+ "latest": "1.12.1",
+ "notes": "Faults mended, the Mediterranean ECA limits first. Install over the old version; your plans and Pro are kept.",
  "changes": [
-  "Maps: islands are now drawn (Jamaica, Cuba, Hispaniola, Puerto Rico, Sicily, Crete, Gotland, Great Britain, Japan and the others); the shade of an ECA or special area lies on the sea only",
-  "Printing the deviation card is now part of Pro; the card on screen stays free",
-  "ECA route check: the changeover card and the list of entries and exits show the same minute",
-  "Sight reduction plot: the names of the bodies and Fix no longer lie over each other",
-  "UKC sheet help: S2 in the Barrass formula is named the velocity-return factor"
+  "ECA route check, Mediterranean: the ECA has its own limits (Cape Trafalgar to Cape Spartel, the Dardanelles); before, the changeover was given late",
+  "Mediterranean ECA and special area: the approaches to Sete, Port-la-Nouvelle and Gabes and the coast of Morocco between Ceuta and Al Hoceima are now inside",
+  "Port to port distance: routes keep off the land of the map; a leg still over land is named",
+  "Passage plan, Reverse: leg type, leg speed and cross-track limit stay with their own leg",
+  "Great circle with a limiting latitude: the waypoint list follows the composite track",
+  "True, magnetic, compass: no answer until Variation and Deviation are both typed",
+  "Also: sight plot centred on the DR, leg speed 0 refused, weather margin in fuel endurance, tide window rounded to the safe side, and smaller faults"
  ],
  "windows": "https://github.com/Trozovka/passplan/releases/latest"
 }
