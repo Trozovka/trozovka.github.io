@@ -34,6 +34,7 @@
 - [Android from WSL2](https://captainmunar.com/android-from-wsl2.html)
 
 ## Links
+- Problems a Master meets: https://captainmunar.com/problems-a-master-meets/ (some of the harder questions of the job, and the tool or the page for each)
 - About: https://captainmunar.com/about/ (In 2012 he ranked #1 in the Philippine Master Mariner licensure examination.)
 - Contact: https://captainmunar.com/contact/ (hello@captainmunar.com)
 - GitHub: https://github.com/Trozovka
