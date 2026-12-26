@@ -12,15 +12,19 @@ item3.URL:https://github.com/Trozovka
 item3.X-ABLabel:GitHub
 item4.URL:https://www.linkedin.com/in/john-winsome-munar-b24302368
 item4.X-ABLabel:LinkedIn
-item5.URL:https://www.facebook.com/profile.php?id=61594726676574
-item5.X-ABLabel:Facebook
-item6.URL:https://www.youtube.com/@johnwinsomemunar
-item6.X-ABLabel:YouTube
-item7.URL:https://www.goodreads.com/captainmunar
-item7.X-ABLabel:Goodreads
-item8.URL:https://www.amazon.com/dp/B0HXQHNMTZ
-item8.X-ABLabel:Book: Command in Narrow Waters
-item9.URL:https://www.amazon.com/dp/B0HXQC5Z3Q
-item9.X-ABLabel:Book: Signed by the Master
+item5.URL:https://www.youtube.com/@johnwinsomemunar
+item5.X-ABLabel:YouTube
+item6.URL:https://www.facebook.com/profile.php?id=61594726676574
+item6.X-ABLabel:Facebook
+item7.URL:https://www.instagram.com/captainmunar/
+item7.X-ABLabel:Instagram
+item8.URL:https://www.tiktok.com/@trozovka
+item8.X-ABLabel:TikTok
+item9.URL:https://www.goodreads.com/captainmunar
+item9.X-ABLabel:Goodreads
+item10.URL:https://www.amazon.com/dp/B0HXQHNMTZ
+item10.X-ABLabel:Book: Command in Narrow Waters
+item11.URL:https://www.amazon.com/dp/B0HXQC5Z3Q
+item11.X-ABLabel:Book: Signed by the Master
 NOTE:Software for seafarers and books for ship Masters.\nMobile: Kotlin\, Dart\nDesktop: Python\, Rust\nTrading: MQL4\, MQL5\, C# (cTrader)
 END:VCARD
