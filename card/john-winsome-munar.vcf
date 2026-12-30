@@ -2,7 +2,7 @@ BEGIN:VCARD
 VERSION:3.0
 N:Munar;John Winsome;;Capt.;
 FN:Capt. John Winsome Munar
-TITLE:Master Mariner. Software developer. Author.
+TITLE:Master Mariner\, Software Developer and Author
 EMAIL;TYPE=INTERNET,WORK:hello@captainmunar.com
 item1.URL:https://captainmunar.com
 item1.X-ABLabel:Website
@@ -24,5 +24,5 @@ item9.URL:https://www.amazon.com/dp/B0HXQHNMTZ
 item9.X-ABLabel:Book: Command in Narrow Waters
 item10.URL:https://www.amazon.com/dp/B0HXQC5Z3Q
 item10.X-ABLabel:Book: Signed by the Master
-NOTE:Software for seafarers and books for ship Masters.\nMobile: Kotlin\, Dart\nDesktop: Python\, Rust
+NOTE:Software for seafarers and books for ship Masters.\nLanguages: Kotlin\, Dart\, Python\, Rust\, JavaScript\, HTML\, CSS\, PowerShell
 END:VCARD
