@@ -12,7 +12,7 @@
 - [Draw a route between two ports](https://captainmunar.com/#draw-a-route): PassPlan's route engine in the browser: distance along the sea lanes, steaming time at your speed, ETA in UTC and in zone time, zone changes and the date line.
 - [Open source](https://captainmunar.com/open-source/): seafarer-route (https://github.com/Trozovka/seafarer-route) and seafarer-ais (https://github.com/Trozovka/seafarer-ais), Rust.
 
-## Carmen Tools, for land and office
+## Carmen Office Tools, for land and office
 - [Carmen Resizer: Photo, Video & ID](https://captainmunar.com/carmen-resizer-2x2-id-photo/): make photos and videos smaller to a size in MB, crop a photo for an ID upload, split a video. Windows, offline. Free; Pro USD 8 once.
 - [Carmen PDF: Compress & Edit](https://captainmunar.com/carmen-pdf/): compress, merge, split, sign and edit PDF files offline. Windows. Free; Pro USD 12 once.
 - [Carmen Sticky Notes](https://captainmunar.com/carmen-sticky-notes/): sticky notes and a notes list with search for Windows. Free, open source.
