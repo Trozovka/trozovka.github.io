@@ -13,7 +13,7 @@ const CFG = {
     carmenresizer: { value: '12.00', name: 'Carmen Resizer Pro (one payment, free updates)' },
     carmen: { value: '20.00', name: 'Carmen PDF Pro + Carmen Resizer Pro (one payment, free updates)' },
     carmensign: { value: '5.00', name: 'Carmen Sign Pro for Windows (one payment, free updates)' },
-    seafarercv: { value: '5.00', name: 'Seafarer CV Pro (one payment, free updates)' },
+    seafarercv: { value: '8.00', name: 'Seafarer CV Pro (one payment, free updates)' },
   },
 };
 const thanks = new URL('thanks.html', document.currentScript.src).href;
