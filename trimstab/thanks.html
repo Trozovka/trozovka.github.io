@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-yWIncZ5P5F/8KQpPPdaTK9+Yb5VDzJoBE9J0R7Bd/b8=' https://www.paypal.com https://www.paypalobjects.com https://c.paypal.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://licence.captainmunar.com https://www.paypal.com https://www.sandbox.paypal.com https://*.paypal.com; frame-src 'self' https://www.paypal.com https://www.sandbox.paypal.com https://*.paypal.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://licence.captainmunar.com https://www.paypal.com https://www.sandbox.paypal.com">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bX4DGyBA+0PyjgMuv9HGUBt/H0yVoeuFCyXngAOkjME=' https://www.paypal.com https://www.paypalobjects.com https://c.paypal.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://licence.captainmunar.com https://www.paypal.com https://www.sandbox.paypal.com https://*.paypal.com; frame-src 'self' https://www.paypal.com https://www.sandbox.paypal.com https://*.paypal.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://licence.captainmunar.com https://www.paypal.com https://www.sandbox.paypal.com">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your licence key</title>
 <meta name="robots" content="noindex">
@@ -37,7 +37,7 @@ let paid = '';
 try { paid = sessionStorage.getItem('payEmail') || ''; sessionStorage.removeItem('payEmail'); } catch (e) { /* the buyer types it below */ }
 $('email').value = paid;
 const post = (path, body) => fetch(server + path, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
-const names = { loadbook: 'TrimStab Pro', navbook: 'PassPlan Pro', carmenpdf: 'Carmen PDF Pro', carmenresizer: 'Carmen Resizer Pro', carmensign: 'Carmen Sign Pro', seafarercv: 'Seafarer CV Pro' };
+const names = { loadbook: 'TrimStab Pro', navbook: 'PassPlan Pro', carmenpdf: 'Carmen PDF Pro', carmenresizer: 'Carmen Resizer Pro', carmensign: 'Carmen Sign Pro', seafarercv: 'Seafarer CV Pro', portdocs: 'PortDocs Pro' };
 const late = 'PayPal is taking longer than usual. Your key will come by email. Nothing after 10 minutes? Press "Send email in case you lost your keys" below.';
 
 // Straight after paying: show the key once PayPal has confirmed (asks for about a minute).

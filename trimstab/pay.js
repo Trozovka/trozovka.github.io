@@ -14,6 +14,8 @@ const CFG = {
     carmen: { value: '20.00', name: 'Carmen PDF Pro + Carmen Resizer Pro (one payment, free updates)' },
     carmensign: { value: '5.00', name: 'Carmen Sign Pro for Windows (one payment, free updates)' },
     seafarercv: { value: '8.00', name: 'Seafarer CV Pro (one payment, free updates)' },
+    portdocs: { value: '19.00', name: 'PortDocs Pro (one payment, free updates)' },
+    bundle3: { value: '55.00', name: 'TrimStab Pro + PassPlan Pro + PortDocs Pro (one payment, free updates)' },
   },
 };
 const thanks = new URL('thanks.html', document.currentScript.src).href;
