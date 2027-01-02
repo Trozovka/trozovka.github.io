@@ -1,14 +1,22 @@
 {
- "latest": "1.12.1",
- "notes": "Faults mended, the Mediterranean ECA limits first. Install over the old version; your plans and Pro are kept.",
+ "latest": "1.13.0",
+ "notes": "Port to port worked out anew, a tidal window across high water, and many faults put right. Some tools that were free are now part of Pro: read the list before you update. Your plans and Pro are kept.",
  "changes": [
-  "ECA route check, Mediterranean: the ECA has its own limits (Cape Trafalgar to Cape Spartel, the Dardanelles); before, the changeover was given late",
-  "Mediterranean ECA and special area: the approaches to Sete, Port-la-Nouvelle and Gabes and the coast of Morocco between Ceuta and Al Hoceima are now inside",
-  "Port to port distance: routes keep off the land of the map; a leg still over land is named",
-  "Passage plan, Reverse: leg type, leg speed and cross-track limit stay with their own leg",
-  "Great circle with a limiting latitude: the waypoint list follows the composite track",
-  "True, magnetic, compass: no answer until Variation and Deviation are both typed",
-  "Also: sight plot centred on the DR, leg speed 0 refused, weather margin in fuel endurance, tide window rounded to the safe side, and smaller faults"
+  "Free and Pro are sorted anew: noon report, port notes, tides, wheel-over, fuel, noon latitude, PDF, Print and Backup everything are now part of Pro. Nothing you typed is lost",
+  "Port to port: routes are worked out anew and checked against a finer map of the land. Open-sea legs stay north of 50 S for weather and ice, and routes keep out of waters not used by default, such as the Minch, Hainan Strait and the inner route of the Great Barrier Reef. For distance only, not for navigation.",
+  "Port to port takes more port codes: SGSIN and those of Ningbo, Qingdao, Makassar, Mindelo, Visakhapatnam, Male, Toamasina and Mykolaiv.",
+  "Import from the ECDIS shows every waypoint, and every line it left out, before anything is added. After adding there is Undo.",
+  "Tidal stream: the rate between slack and maximum. Unit converter: time and angle. Tides: the time zone of the tide table, and a window that runs across high water.",
+  "A plan made from a Port to port route says that it is a draft, on the page, on paper and in the route files.",
+  "How to use and About say what PassPlan can do.",
+  "Tides: times from the tide table were printed with \"UTC\" after them. They are now printed as typed, and the paper says which clock they are on.",
+  "Import of CSV and text lists: a decimal comma, or N, S, E, W in a column of its own, could be read wrong. Both are now read right, or left out with the reason.",
+  "Port to port: Mumbai to Chennai and like routes go south of Sri Lanka, no more over Adam's Bridge.",
+  "No figure stands in for one you did not type: speed, squat allowance and daily fuel wait for you.",
+  "Limits are cut to the safe side: the highest speed for the UKC required, the UKC and the CPA are cut down; the height of tide needed is cut up.",
+  "Gibraltar, Wakkanai and Chiwan are put right in the port list.",
+  "Only one PassPlan opens at a time. Opening it again brings the open window to the front.",
+  "PassPlan ends when its window is closed, and saves what you typed last."
  ],
  "windows": "https://github.com/Trozovka/passplan/releases/latest"
 }
