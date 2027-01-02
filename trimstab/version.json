@@ -1,13 +1,11 @@
 {
- "latest": "1.7.0",
- "notes": "Several density samples, ballast straight into the survey, times and surveyor's company on the print, and a paste from Excel that refuses what it cannot read for certain.",
+ "latest": "1.8.0",
+ "notes": "A new look with a colour for every group of tools, a new icon, and TrimStab ends when its window is closed. Nothing changed in the calculations.",
  "changes": [
-  "Draft survey: a box for each density sample of the dock water; the survey uses the mean",
-  "Ballast: Use in draft survey puts the ballast on board into the deductibles, with Undo",
-  "Print: times commenced and completed, and the surveyor's company",
-  "Paste from Excel reads the hydrostatic table by its headings; what is not certain is refused, with the line named",
-  "Before Save, displacement and TPC are compared",
-  "The ship form from Excel shows what was read before the ship is added"
+  "A new look: every group of tools has its own colour, by day and by night. New icon",
+  "TrimStab ends when its window is closed, and saves what you typed last",
+  "Only one TrimStab opens at a time",
+  "Nothing changed in the calculations"
  ],
  "windows": "https://github.com/Trozovka/trimstab/releases/latest"
 }
